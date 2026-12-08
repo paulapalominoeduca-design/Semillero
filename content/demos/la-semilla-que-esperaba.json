@@ -1,0 +1,16 @@
+{
+  "fecha": "2026-12-07",
+  "orden": 3,
+  "titulo": "La semilla que esperaba",
+  "tipo": "cuento",
+  "juego": "cuento",
+  "edad": "4-7 años",
+  "resumen": "Un cuento breve en el que quien lee decide cómo cuidar una semilla.",
+  "finalidad": "Anticipar consecuencias y conversar sobre la paciencia y el cuidado.",
+  "lineas": [
+    "creative-resources",
+    "learning-design"
+  ],
+  "revision": true,
+  "ilustracion": "historias"
+}

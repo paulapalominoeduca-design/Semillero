@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-07",
+  "destacado": true,
+  "estado": "semilla",
+  "revision": true,
+  "ilustracion": "museo",
+  "orden": 3,
+  "titulo": "El museo de los pequeños creadores",
+  "resumen": "Arte, ciencia y cultura que culminan en una exposición abierta a las familias.",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "edad": "3-8 años",
+  "lineas": [
+    "learning-design",
+    "school-family"
+  ],
+  "temas": [
+    "abp",
+    "aprendizaje-cooperativo"
+  ],
+  "etiquetas": [
+    "museo",
+    "arte",
+    "familias"
+  ],
+  "descripcion": "El alumnado investiga, crea, selecciona sus obras y decide cómo contarlas a quien las visite.",
+  "justificacion": "Exponer para un público real da sentido a revisar y explicar el propio trabajo.",
+  "objetivos": [
+    "Crear con distintos lenguajes.",
+    "Tomar decisiones sobre qué mostrar y cómo.",
+    "Explicar un proceso a otras personas."
+  ],
+  "desarrollo": "1. ¿Qué es un museo?\n2. Elegimos qué queremos investigar.\n3. Talleres de creación.\n4. Diseñamos salas, rótulos y recorrido.\n5. Inauguración con guías infantiles.",
+  "materiales": [
+    "Materiales plásticos y reciclados",
+    "Peanas y cartelas",
+    "Grabadora para audioguías"
+  ],
+  "evaluacion": "Portafolio de proceso y conversación sobre lo que cada cual cambiaría.",
+  "adaptacionCentros": "Puede ocupar un aula, un pasillo o todo el centro."
+}

@@ -1,0 +1,60 @@
+{
+  "ejemplo": true,
+  "titulo": "Organizador: sé, quiero saber, he aprendido",
+  "fecha": "2026-11-30",
+  "destacado": false,
+  "tipo": "organizadores-graficos",
+  "etapa": [
+    "primaria"
+  ],
+  "nivel": "Todos los ciclos",
+  "edad": "7-12 años",
+  "area": "Interdisciplinar",
+  "categorias": [
+    "primaria:ciencias",
+    "primaria:proyectos-interdisciplinares"
+  ],
+  "temas": [
+    "abp",
+    "metodologias-activas"
+  ],
+  "etiquetas": [
+    "investigación",
+    "proyectos",
+    "organizadores"
+  ],
+  "resumen": "Tres columnas para activar ideas previas y cerrar una investigación.",
+  "descripcion": "Útil al inicio y al final de un proyecto: hace visible el recorrido del equipo.",
+  "objetivos": [
+    "Activar conocimientos previos.",
+    "Formular preguntas investigables.",
+    "Sintetizar lo aprendido."
+  ],
+  "materiales": [
+    "Plantilla impresa",
+    "Notas adhesivas"
+  ],
+  "adaptaciones": "Permitir dibujos o dictado a un compañero.",
+  "archivos": [
+    {
+      "nombre": "Organizador gráfico",
+      "archivo": "/media/documentos/organizador-kwl.pdf"
+    }
+  ],
+  "colecciones": [
+    "ciencia"
+  ],
+  "edades": [
+    "6-8",
+    "8-12"
+  ],
+  "finalidades": [
+    "investigar",
+    "evaluar"
+  ],
+  "lineas": [
+    "learning-design"
+  ],
+  "utilidad": "Deja constancia del punto de partida y de lo aprendido.",
+  "lamina": "/media/imagenes/lamina-organizador-kwl.webp"
+}

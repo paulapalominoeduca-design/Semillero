@@ -1,0 +1,25 @@
+{
+  "pendiente": true,
+  "nombre": "Paula Palomino García",
+  "cargo": "[Tu titulación o puesto actual]",
+  "foto": "",
+  "presentacion": "Semillero es mi sitio para dar forma a las ideas que se me ocurren para el aula. Lo hago porque me gusta y quiero hacerlo.",
+  "filosofia": "[Cuenta tu forma de entender la educación. Puedes partir de ideas como el juego, la inclusión o la escuela abierta al entorno, y escribirlas con tus palabras.]",
+  "formacion": [
+    {
+      "periodo": "[Año]",
+      "titulo": "[Título o curso]",
+      "detalle": "[Centro y breve descripción]"
+    }
+  ],
+  "experiencia": [
+    {
+      "periodo": "[Años]",
+      "titulo": "[Puesto]",
+      "detalle": "[Centro, etapa y aprendizajes principales]"
+    }
+  ],
+  "especialidades": [],
+  "competencias": [],
+  "herramientas": []
+}

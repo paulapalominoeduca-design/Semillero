@@ -1,0 +1,42 @@
+{
+  "titular": "Ideas para compartir",
+  "intro": "Semillero está abierto. Si algo de lo que hay aquí te inspira, o te apetece pensar una idea a medias, me encantará leerte.",
+  "propuestas": [
+    {
+      "titulo": "Imaginar un proyecto para Infantil",
+      "detalle": "Partir de una curiosidad o necesidad y convertirla en una secuencia de experiencias.",
+      "entrega": "Documento de diseño, secuencia y criterios de observación.",
+      "enlace": "/proyectos/"
+    },
+    {
+      "titulo": "Crear un material a medida",
+      "detalle": "Materiales manipulativos, paneles y juegos adaptados al grupo y a la línea del centro.",
+      "entrega": "Archivos listos para imprimir e instrucciones de uso.",
+      "enlace": "/recursos/"
+    },
+    {
+      "titulo": "Probar el pensamiento computacional",
+      "detalle": "Un itinerario que empieza sin pantallas y avanza a su ritmo.",
+      "entrega": "Itinerario por edades y retos de ejemplo.",
+      "enlace": "/proyectos/pensamiento-sin-pantallas/"
+    },
+    {
+      "titulo": "Inventar experiencias digitales",
+      "detalle": "Escenas 3D, narrativas interactivas o espacios transformados, cuando aporten al aprendizaje.",
+      "entrega": "Guion, prototipo y guía para el aula.",
+      "enlace": "/demos/"
+    },
+    {
+      "titulo": "Hacer materiales más inclusivos",
+      "detalle": "Revisión y diseño con criterios DUA y de accesibilidad cognitiva, en coordinación con orientación.",
+      "entrega": "Versiones con apoyos visuales y varias formas de respuesta.",
+      "enlace": "/estudio/inclusive-design/"
+    },
+    {
+      "titulo": "Acercar a las familias",
+      "detalle": "Propuestas para que las familias comprendan y compartan lo que ocurre en el aula.",
+      "entrega": "Guion del taller y material para casa.",
+      "enlace": "/estudio/school-family/"
+    }
+  ]
+}

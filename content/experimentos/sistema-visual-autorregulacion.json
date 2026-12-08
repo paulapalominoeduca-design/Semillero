@@ -1,0 +1,39 @@
+{
+  "fecha": "2026-12-07",
+  "estado": "semilla",
+  "revision": true,
+  "orden": 4,
+  "titulo": "¿Podemos crear un sistema visual para trabajar la autorregulación emocional?",
+  "resumen": "Un panel construido con el grupo para elegir cómo volver a la calma.",
+  "edad": "4-7 años",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "lineas": [
+    "inclusive-design"
+  ],
+  "temas": [
+    "dua"
+  ],
+  "etiquetas": [
+    "autorregulación",
+    "emociones",
+    "apoyos visuales"
+  ],
+  "problema": "En un momento de malestar cuesta recordar o verbalizar qué puede ayudar.",
+  "idea": "Estrategias elegidas por el propio alumnado, representadas con imágenes y siempre a su alcance.",
+  "competencias": "Autoconocimiento, comunicación y convivencia.",
+  "objetivos": [
+    "Reconocer que necesita una pausa.",
+    "Elegir una estrategia disponible."
+  ],
+  "materiales": [
+    "Panel",
+    "Imágenes de estrategias",
+    "Rincón tranquilo"
+  ],
+  "desarrollo": "1. Conversar sobre qué ayuda a cada cual.\n2. Representarlo.\n3. Practicar en momentos de calma.\n4. Ofrecerlo sin imponerlo.\n5. Revisarlo.",
+  "evaluacion": "Registro descriptivo del uso del panel. Ante dificultades persistentes, coordinación con orientación y familia.",
+  "mejoras": "Versión individual portátil."
+}

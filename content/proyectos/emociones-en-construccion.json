@@ -1,0 +1,49 @@
+{
+  "fecha": "2026-12-07",
+  "destacado": true,
+  "estado": "semilla",
+  "revision": true,
+  "ilustracion": "emociones",
+  "orden": 5,
+  "titulo": "Emociones en construcción",
+  "resumen": "Recursos y experiencias para reconocer, nombrar y regular lo que sentimos.",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "edad": "3-8 años",
+  "lineas": [
+    "inclusive-design",
+    "creative-resources",
+    "school-family"
+  ],
+  "temas": [
+    "dua"
+  ],
+  "etiquetas": [
+    "emociones",
+    "autorregulación",
+    "apoyos visuales"
+  ],
+  "descripcion": "Un sistema de apoyos visuales y rutinas que se construye con el grupo y puede compartirse con las familias.",
+  "justificacion": "Poner nombre y disponer de estrategias visibles ayuda a pedir y aceptar ayuda, sin clasificar las emociones en buenas y malas.",
+  "objetivos": [
+    "Identificar señales en el propio cuerpo.",
+    "Elegir una estrategia para volver a la calma.",
+    "Respetar cómo se sienten otras personas."
+  ],
+  "desarrollo": "1. Un vocabulario emocional compartido.\n2. El cuerpo da pistas.\n3. Construimos un panel de estrategias.\n4. Lo usamos en situaciones cotidianas.\n5. Lo revisamos con el grupo.",
+  "materiales": [
+    "Cartel de emociones",
+    "Panel de estrategias",
+    "Espacio tranquilo"
+  ],
+  "evaluacion": "Observación del uso espontáneo de las estrategias. No se puntúan las emociones.",
+  "adaptacionCentros": "Puede integrarse en la tutoría y las rutinas ya existentes.",
+  "archivos": [
+    {
+      "nombre": "Cartel de emociones (material de ejemplo)",
+      "archivo": "/media/documentos/semaforo-emociones.pdf"
+    }
+  ]
+}

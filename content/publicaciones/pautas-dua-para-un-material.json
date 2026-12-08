@@ -1,0 +1,23 @@
+{
+  "ejemplo": true,
+  "titulo": "Cinco preguntas DUA para revisar un material",
+  "fecha": "2026-11-18",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "temas": [
+    "dua"
+  ],
+  "categorias": [
+    "infantil:dua",
+    "infantil:atencion-a-la-diversidad"
+  ],
+  "etiquetas": [
+    "inclusión",
+    "apoyos visuales"
+  ],
+  "resumen": "Una lista breve para detectar barreras antes de llevar una actividad al aula.",
+  "descripcion": "1. ¿Se puede acceder a la información por más de una vía?\n2. ¿Hay más de una forma de responder?\n3. ¿Existe alguna elección que favorezca la implicación?\n4. ¿Están claros el objetivo y los pasos?\n5. ¿Qué apoyo puede retirarse cuando deje de ser necesario?",
+  "seccion": "inclusion"
+}

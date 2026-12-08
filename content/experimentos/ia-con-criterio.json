@@ -1,0 +1,37 @@
+{
+  "fecha": "2026-12-07",
+  "estado": "semilla",
+  "revision": true,
+  "orden": 5,
+  "titulo": "¿Cómo introducir la inteligencia artificial de manera crítica y apropiada en la educación?",
+  "resumen": "Primero comprender que una máquina puede equivocarse; la herramienta la maneja el adulto.",
+  "edad": "6-8 años",
+  "etapa": [
+    "primaria"
+  ],
+  "lineas": [
+    "edtech"
+  ],
+  "temas": [
+    "inteligencia-artificial",
+    "competencia-digital"
+  ],
+  "etiquetas": [
+    "inteligencia artificial",
+    "pensamiento crítico"
+  ],
+  "problema": "El alumnado oye hablar de la IA sin distinguir qué puede hacer ni cuándo falla.",
+  "idea": "Jugar a ser una máquina que clasifica con pocos ejemplos para descubrir cómo se producen sus errores.",
+  "competencias": "Clasificación, argumentación y ciudadanía digital.",
+  "objetivos": [
+    "Explicar que los ejemplos influyen en las respuestas.",
+    "Comprobar una respuesta antes de darla por buena."
+  ],
+  "materiales": [
+    "Tarjetas de imágenes",
+    "Cajas de clasificación"
+  ],
+  "desarrollo": "1. Enseñar categorías con pocos ejemplos.\n2. Presentar un caso nuevo y ambiguo.\n3. Hablar del error.\n4. Añadir ejemplos más variados.\n5. Acordar normas: preguntar, comprobar y no compartir datos.",
+  "evaluacion": "Explicaciones orales sobre por qué se equivocó la «máquina».",
+  "mejoras": "Demostración docente con una herramienta real, revisando antes su edad mínima, privacidad y normas del centro."
+}

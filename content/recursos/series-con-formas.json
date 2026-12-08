@@ -1,0 +1,70 @@
+{
+  "ejemplo": true,
+  "titulo": "Series con formas: ¿qué viene después?",
+  "fecha": "2026-12-06",
+  "destacado": true,
+  "tipo": "tarjetas",
+  "etapa": [
+    "infantil"
+  ],
+  "nivel": "2.º ciclo",
+  "edad": "4-6 años",
+  "area": "Descubrimiento y exploración del entorno",
+  "duracion": "2 sesiones de 30 minutos",
+  "categorias": [
+    "infantil:logico-matematica",
+    "infantil:recursos-manipulativos"
+  ],
+  "temas": [
+    "pensamiento-computacional"
+  ],
+  "herramienta": "juegos-interactivos",
+  "etiquetas": [
+    "patrones",
+    "series",
+    "manipulativos"
+  ],
+  "resumen": "Tarjetas y un juego en pantalla para reconocer, continuar e inventar patrones.",
+  "descripcion": "Primero se construyen series con el cuerpo y con objetos del aula. Después se trabaja con las tarjetas recortables y, por último, con el juego en pantalla.",
+  "objetivos": [
+    "Reconocer el núcleo que se repite en una serie.",
+    "Continuar y crear patrones sencillos.",
+    "Explicar con sus palabras la regla utilizada."
+  ],
+  "materiales": [
+    "Tarjetas imprimibles",
+    "Objetos pequeños del aula",
+    "Pizarra digital o tableta (opcional)"
+  ],
+  "desarrollo": "## Con el cuerpo\nLa maestra inicia una secuencia de gestos (palmada, salto) y el grupo la continúa.\n\n## Con las manos\nEn pequeño grupo, cada niño o niña continúa una serie empezada y después inventa la suya.\n\n## En pantalla\nPor turnos, resuelven el juego explicando por qué eligen cada pieza.",
+  "adaptaciones": "- Empezar con patrones AB y piezas grandes.\n- Ofrecer apoyo verbal rítmico: «círculo, cuadrado…».\n- Quien necesite más reto, puede crear un patrón para que otra persona lo descubra.",
+  "archivos": [
+    {
+      "nombre": "Tarjetas para hacer series",
+      "archivo": "/media/documentos/tarjetas-series.pdf"
+    }
+  ],
+  "enlaces": [
+    {
+      "texto": "Jugar a «Sigue la serie»",
+      "url": "/juegos/series/"
+    }
+  ],
+  "colecciones": [
+    "matematicas-manipulativas",
+    "pensamiento-computacional",
+    "juegos-de-aula"
+  ],
+  "edades": [
+    "4-5",
+    "5-6"
+  ],
+  "finalidades": [
+    "practicar"
+  ],
+  "lineas": [
+    "creative-resources"
+  ],
+  "utilidad": "Hace visible la regla que se repite, base del razonamiento lógico y de la idea de algoritmo.",
+  "lamina": "/media/imagenes/lamina-tarjetas-series.webp"
+}

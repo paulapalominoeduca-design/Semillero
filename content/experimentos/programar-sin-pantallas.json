@@ -1,0 +1,37 @@
+{
+  "fecha": "2026-12-07",
+  "estado": "semilla",
+  "revision": true,
+  "orden": 1,
+  "titulo": "¿Podemos enseñar programación a niños de cuatro años sin pantallas?",
+  "resumen": "Instrucciones, cuerpo y flechas para empezar a pensar como quien programa.",
+  "edad": "4-5 años",
+  "etapa": [
+    "infantil"
+  ],
+  "lineas": [
+    "edtech"
+  ],
+  "temas": [
+    "pensamiento-computacional"
+  ],
+  "etiquetas": [
+    "sin pantallas",
+    "pensamiento computacional"
+  ],
+  "problema": "La programación suele asociarse a dispositivos, cuando sus ideas básicas (orden, anticipación, corrección) pueden vivirse con el cuerpo.",
+  "idea": "El aula es el tablero y el alumnado alterna dos papeles: quien da las instrucciones y quien las ejecuta literalmente.",
+  "competencias": "Orientación espacial, lenguaje para dar instrucciones y resolución de problemas.",
+  "objetivos": [
+    "Secuenciar dos o tres movimientos.",
+    "Detectar que una instrucción no lleva a la meta y cambiarla."
+  ],
+  "materiales": [
+    "Cinta adhesiva para la cuadrícula",
+    "Tarjetas de flechas",
+    "Un objeto meta"
+  ],
+  "desarrollo": "1. Jugar a robot con órdenes orales.\n2. Introducir una flecha por movimiento.\n3. Ordenar las flechas antes de moverse.\n4. Probar y cambiar solo lo que falla.",
+  "evaluacion": "¿Anticipa antes de moverse? ¿Localiza el paso erróneo? Evidencias: foto de la secuencia y frases literales del alumnado.",
+  "mejoras": "Añadir obstáculos, repeticiones o un robot de suelo cuando la idea esté afianzada."
+}

@@ -1,0 +1,54 @@
+{
+  "ejemplo": true,
+  "titulo": "Idea de escape room de lengua",
+  "fecha": "2026-11-24",
+  "tipo": "propuesta",
+  "etapa": [
+    "primaria"
+  ],
+  "nivel": "2.º ciclo",
+  "edad": "8-10 años",
+  "area": "Lengua",
+  "categorias": [
+    "primaria:lengua",
+    "primaria:gamificacion"
+  ],
+  "temas": [
+    "gamificacion",
+    "competencia-digital"
+  ],
+  "herramienta": "genially",
+  "etiquetas": [
+    "gamificación",
+    "comprensión lectora"
+  ],
+  "resumen": "Un guion de retos encadenados, preparado para montarlo en Genially o en papel.",
+  "descripcion": "La narrativa conecta tres pruebas de comprensión. Cada una entrega una parte de la clave final.",
+  "objetivos": [
+    "Localizar e inferir información en un texto breve.",
+    "Colaborar para resolver un reto."
+  ],
+  "desarrollo": "1. Presentar el misterio.\n2. Resolver tres pruebas en equipo.\n3. Reunir la clave y comentar las estrategias utilizadas.",
+  "enlaces": [
+    {
+      "texto": "Abrir Genially",
+      "url": "https://genially.com/"
+    }
+  ],
+  "colecciones": [
+    "recursos-digitales",
+    "juegos-de-aula",
+    "lectoescritura"
+  ],
+  "edades": [
+    "8-12"
+  ],
+  "finalidades": [
+    "practicar",
+    "cooperar"
+  ],
+  "lineas": [
+    "edtech"
+  ],
+  "utilidad": "Da un propósito a la lectura atenta."
+}

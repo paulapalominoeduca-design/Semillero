@@ -1,0 +1,20 @@
+{
+  "ejemplo": true,
+  "titulo": "IA en la preparación de clases: por dónde empezar con prudencia",
+  "fecha": "2026-12-01",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "temas": [
+    "inteligencia-artificial",
+    "competencia-digital"
+  ],
+  "etiquetas": [
+    "inteligencia artificial",
+    "profesorado"
+  ],
+  "resumen": "Tres precauciones antes de usar un asistente de IA para crear materiales.",
+  "descripcion": "La inteligencia artificial puede ayudar a esbozar actividades o a reescribir un texto con distinta dificultad. La decisión pedagógica sigue siendo docente.\n\n## Antes de empezar\n- No introduzcas datos personales del alumnado.\n- Revisa la exactitud de lo que genere.\n- Consulta las normas de tu centro y las condiciones de la herramienta.",
+  "seccion": "ia"
+}

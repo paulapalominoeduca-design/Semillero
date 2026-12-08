@@ -1,0 +1,39 @@
+{
+  "fecha": "2026-12-07",
+  "estado": "semilla",
+  "revision": true,
+  "orden": 2,
+  "titulo": "¿Podemos convertir el aula en un museo interactivo?",
+  "resumen": "El alumnado como comisario, guía y creador de su propia exposición.",
+  "edad": "5-7 años",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "lineas": [
+    "learning-design",
+    "school-family"
+  ],
+  "temas": [
+    "abp"
+  ],
+  "etiquetas": [
+    "museo",
+    "familias"
+  ],
+  "problema": "Muchas producciones se guardan sin que nadie pregunte por ellas.",
+  "idea": "Cada obra tiene una cartela y una explicación grabada por su autor o autora.",
+  "competencias": "Expresión oral, creación artística y toma de decisiones.",
+  "objetivos": [
+    "Seleccionar una obra y justificarlo.",
+    "Explicarla a un visitante."
+  ],
+  "materiales": [
+    "Obras del grupo",
+    "Cartelas",
+    "Grabadora"
+  ],
+  "desarrollo": "1. Observar cómo se organiza un museo.\n2. Elegir obras.\n3. Escribir o dictar cartelas.\n4. Ensayar la visita.\n5. Abrir las puertas.",
+  "evaluacion": "Grabaciones de las explicaciones y autoevaluación con apoyos visuales.",
+  "mejoras": "Recorrido accesible con pictogramas y piezas que puedan tocarse."
+}

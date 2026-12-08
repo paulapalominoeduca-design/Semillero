@@ -1,0 +1,43 @@
+{
+  "ejemplo": true,
+  "titulo": "El huerto nos pregunta",
+  "fecha": "2026-12-04",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "edad": "5-8 años",
+  "area": "Interdisciplinar",
+  "duracion": "Un trimestre",
+  "categorias": [
+    "infantil:proyectos-educativos",
+    "primaria:proyectos-interdisciplinares"
+  ],
+  "temas": [
+    "abp",
+    "aprendizaje-cooperativo"
+  ],
+  "etiquetas": [
+    "huerto",
+    "investigación",
+    "proyectos"
+  ],
+  "resumen": "Un proyecto para observar, medir y cuidar un pequeño huerto escolar.",
+  "descripcion": "El proyecto parte de una pregunta del grupo: ¿qué necesita una semilla para crecer? A partir de ella se diseñan observaciones y pequeñas experiencias.",
+  "objetivos": [
+    "Observar los cambios de un ser vivo.",
+    "Registrar datos de forma gráfica.",
+    "Asumir responsabilidades de cuidado."
+  ],
+  "materiales": [
+    "Semillas y macetas o bancales",
+    "Tierra y regaderas",
+    "Cuaderno de campo",
+    "Lupas"
+  ],
+  "metodologia": "Aprendizaje basado en proyectos con equipos cooperativos.",
+  "desarrollo": "## Preguntamos\nRecogemos ideas previas y dudas.\n\n## Investigamos\nSembramos en distintas condiciones y observamos cada semana.\n\n## Compartimos\nPreparamos una pequeña exposición para las familias.",
+  "adaptaciones": "Registro con dibujos, fotografías o audio según las necesidades.",
+  "resultados": "En este apartado se describen los resultados reales observados y los instrumentos de evaluación utilizados. Este ejemplo no incluye resultados porque no corresponde a una experiencia realizada.",
+  "borrador": true
+}

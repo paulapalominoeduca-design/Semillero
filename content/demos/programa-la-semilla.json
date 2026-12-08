@@ -1,0 +1,14 @@
+{
+  "fecha": "2026-12-07",
+  "orden": 1,
+  "titulo": "Programa la semilla",
+  "tipo": "pensamiento",
+  "juego": "camino",
+  "edad": "5-8 años",
+  "resumen": "Ordena las flechas para que la semilla llegue al agua.",
+  "finalidad": "Secuenciar, anticipar un recorrido y depurar errores antes de volver a intentarlo.",
+  "lineas": [
+    "edtech"
+  ],
+  "ilustracion": "demo-camino"
+}

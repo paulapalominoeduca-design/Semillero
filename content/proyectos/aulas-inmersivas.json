@@ -1,0 +1,45 @@
+{
+  "fecha": "2026-12-07",
+  "destacado": true,
+  "estado": "semilla",
+  "revision": true,
+  "ilustracion": "inmersivas",
+  "orden": 4,
+  "titulo": "Aulas inmersivas",
+  "resumen": "Convertir el espacio en un escenario donde se investiga desde dentro.",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "edad": "4-8 años",
+  "lineas": [
+    "edtech",
+    "learning-design"
+  ],
+  "temas": [
+    "recursos-tecnologicos",
+    "metodologias-activas"
+  ],
+  "etiquetas": [
+    "inmersivo",
+    "espacios",
+    "3D"
+  ],
+  "descripcion": "Luz, sonido, objetos y, cuando aporte algo, proyección o escenas 3D transforman el aula en un lugar que explorar.",
+  "justificacion": "El espacio puede provocar preguntas y ofrecer varias formas de participar. La tecnología es opcional, no el objetivo.",
+  "objetivos": [
+    "Explorar y formular preguntas.",
+    "Orientarse en un entorno con propósito.",
+    "Colaborar para resolver misiones."
+  ],
+  "desarrollo": "1. Elegir el escenario.\n2. Diseñar zonas y recorridos.\n3. Vivir la experiencia en pequeños grupos.\n4. Conversar y documentar.",
+  "materiales": [
+    "Telas, cajas y elementos del entorno",
+    "Lámparas o linternas",
+    "Sonidos",
+    "Proyector o escena 3D (opcional)"
+  ],
+  "evaluacion": "Preguntas que surgen, estrategias de exploración y relato posterior.",
+  "adaptaciones": "Anticipar el recorrido con imágenes, ofrecer una zona de calma y regular luz y sonido.",
+  "adaptacionCentros": "Existe una versión de bajo coste sin dispositivos."
+}

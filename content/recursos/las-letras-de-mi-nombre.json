@@ -1,0 +1,51 @@
+{
+  "ejemplo": true,
+  "titulo": "Las letras de mi nombre",
+  "fecha": "2026-12-03",
+  "tipo": "fichas",
+  "etapa": [
+    "infantil"
+  ],
+  "nivel": "5 años",
+  "edad": "5-6 años",
+  "area": "Comunicación y representación de la realidad",
+  "categorias": [
+    "infantil:lectoescritura"
+  ],
+  "etiquetas": [
+    "nombre propio",
+    "lectoescritura"
+  ],
+  "resumen": "Una ficha abierta para explorar el nombre propio al ritmo de cada niño y niña.",
+  "descripcion": "El nombre propio es una palabra con enorme sentido para quien aprende. La ficha permite escribir como cada cual sabe antes de comparar con el modelo.",
+  "objetivos": [
+    "Reconocer el propio nombre.",
+    "Comparar letras iniciales entre palabras."
+  ],
+  "materiales": [
+    "Ficha impresa",
+    "Tarjeta con el nombre"
+  ],
+  "adaptaciones": "Permitir letras móviles en lugar de lápiz.",
+  "archivos": [
+    {
+      "nombre": "Ficha: las letras de mi nombre",
+      "archivo": "/media/documentos/mi-nombre.pdf"
+    }
+  ],
+  "colecciones": [
+    "lectoescritura"
+  ],
+  "edades": [
+    "5-6"
+  ],
+  "finalidades": [
+    "practicar",
+    "evaluar"
+  ],
+  "lineas": [
+    "creative-resources"
+  ],
+  "utilidad": "Permite observar cómo escribe cada niño o niña a partir de una palabra con significado propio.",
+  "lamina": "/media/imagenes/lamina-mi-nombre.webp"
+}

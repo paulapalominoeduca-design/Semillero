@@ -1,0 +1,15 @@
+{
+  "fecha": "2026-12-07",
+  "orden": 2,
+  "titulo": "Sigue la serie",
+  "tipo": "juego",
+  "edad": "4-7 años",
+  "resumen": "Observa el patrón y elige la pieza que va después.",
+  "finalidad": "Reconocer el núcleo que se repite y justificar la elección.",
+  "lineas": [
+    "creative-resources",
+    "edtech"
+  ],
+  "enlace": "/juegos/series/",
+  "ilustracion": "demo-serie"
+}

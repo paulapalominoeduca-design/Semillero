@@ -1,0 +1,40 @@
+{
+  "fecha": "2026-12-07",
+  "estado": "semilla",
+  "revision": true,
+  "orden": 3,
+  "titulo": "¿Cómo enseñar matemáticas a través de una ciudad construida por los niños?",
+  "resumen": "Calles, edificios y planos para contar, medir y orientarse con un motivo.",
+  "edad": "5-8 años",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "lineas": [
+    "learning-design",
+    "creative-resources"
+  ],
+  "temas": [
+    "metodologias-activas"
+  ],
+  "etiquetas": [
+    "matemáticas",
+    "manipulativos"
+  ],
+  "problema": "Las nociones de medida y posición pueden quedarse en ejercicios sin contexto.",
+  "idea": "Una ciudad que crece por encargos: cada nuevo edificio plantea un problema matemático.",
+  "competencias": "Sentido numérico, de la medida y espacial.",
+  "objetivos": [
+    "Contar y comparar cantidades.",
+    "Medir con unidades no convencionales.",
+    "Describir recorridos."
+  ],
+  "materiales": [
+    "Cajas y bloques",
+    "Papel continuo",
+    "Cuerdas y regletas"
+  ],
+  "desarrollo": "1. Observar el barrio.\n2. Dibujar un primer plano.\n3. Construir por encargos.\n4. Medir distancias.\n5. Dar direcciones para llegar a un lugar.",
+  "evaluacion": "Fotografías de las construcciones y registro de las estrategias para contar o medir.",
+  "mejoras": "Introducir dinero simbólico o recorridos programados."
+}

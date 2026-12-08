@@ -1,0 +1,62 @@
+{
+  "fecha": "2026-12-07",
+  "destacado": true,
+  "estado": "semilla",
+  "revision": true,
+  "ilustracion": "pensamiento",
+  "orden": 1,
+  "titulo": "Pensamiento computacional sin pantallas",
+  "resumen": "Un programa para trabajar lógica, secuencias y algoritmos con cuentos, juegos y materiales que se tocan.",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "edad": "4-7 años",
+  "lineas": [
+    "edtech",
+    "learning-design"
+  ],
+  "temas": [
+    "pensamiento-computacional"
+  ],
+  "etiquetas": [
+    "pensamiento computacional",
+    "sin pantallas",
+    "manipulativos"
+  ],
+  "descripcion": "Antes de programar una máquina se puede aprender a pensar en pasos: ordenar, anticipar, probar y corregir. La propuesta parte del cuerpo, pasa por objetos y llega a la representación con símbolos.",
+  "justificacion": "En estas edades se aprende actuando. Trabajar sin pantallas permite hablar sobre lo que se hace, compartir estrategias y tratar el error como parte natural del proceso.",
+  "objetivos": [
+    "Ordenar una secuencia de acciones para lograr una meta.",
+    "Reconocer patrones y repeticiones.",
+    "Descomponer un reto en pasos pequeños.",
+    "Localizar y corregir un error."
+  ],
+  "competencias": "Pensamiento lógico, expresión oral para explicar estrategias, orientación espacial y cooperación. La concreción curricular se ajustará a la normativa de cada comunidad.",
+  "desarrollo": "## 1. El cuerpo programa\nUna persona da instrucciones y otra se mueve por una cuadrícula en el suelo.\n\n## 2. Las manos ordenan\nTarjetas de flechas para escribir el recorrido antes de probarlo.\n\n## 3. Las historias repiten\nCuentos acumulativos para descubrir patrones y bucles.\n\n## 4. El equipo depura\nSe entrega un recorrido con un error para encontrarlo.\n\n## 5. Creamos el reto\nCada grupo inventa un desafío para otro.",
+  "materiales": [
+    "Cuadrícula de suelo",
+    "Tarjetas de flechas",
+    "Tarjetas para series",
+    "Cuentos con estructura repetitiva"
+  ],
+  "evaluacion": "Observación con una lista sencilla (anticipa, prueba, explica, corrige) y fotografías de las secuencias construidas, siempre con las autorizaciones necesarias.",
+  "adaptaciones": "Menos casillas, apoyo con pictogramas, flechas táctiles y posibilidad de señalar en lugar de verbalizar.",
+  "adaptacionCentros": "Se puede empezar con una sesión quincenal en un solo nivel y ampliar después. No requiere dispositivos.",
+  "archivos": [
+    {
+      "nombre": "Tablero de recorridos (material de ejemplo)",
+      "archivo": "/media/documentos/tablero-recorridos.pdf"
+    },
+    {
+      "nombre": "Tarjetas para series (material de ejemplo)",
+      "archivo": "/media/documentos/tarjetas-series.pdf"
+    }
+  ],
+  "enlaces": [
+    {
+      "texto": "Probar la demostración «Programa la semilla»",
+      "url": "/demos/programa-la-semilla/"
+    }
+  ]
+}

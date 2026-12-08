@@ -1,0 +1,49 @@
+{
+  "fecha": "2026-12-07",
+  "destacado": true,
+  "estado": "semilla",
+  "revision": true,
+  "ilustracion": "historias",
+  "orden": 2,
+  "titulo": "Historias que enseñan",
+  "resumen": "Un universo narrativo con personajes, cuentos y retos que conectan distintas áreas.",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "edad": "4-7 años",
+  "lineas": [
+    "learning-design",
+    "creative-resources"
+  ],
+  "temas": [
+    "metodologias-activas"
+  ],
+  "etiquetas": [
+    "cuentos",
+    "narrativa",
+    "interdisciplinar"
+  ],
+  "descripcion": "Un mundo narrativo estable en el que cada cuento abre un problema que el grupo ayuda a resolver.",
+  "justificacion": "La narración da contexto y emoción a los retos y favorece que unas experiencias se conecten con otras.",
+  "objetivos": [
+    "Escuchar, anticipar y reconstruir relatos.",
+    "Resolver retos vinculados a la historia.",
+    "Inventar nuevos episodios en grupo."
+  ],
+  "desarrollo": "1. Presentar el mundo y sus personajes.\n2. Un cuento plantea un problema.\n3. Retos de lenguaje, lógica y ciencia.\n4. El grupo decide cómo continúa.\n5. Creación de un episodio propio.",
+  "materiales": [
+    "Cuentos ilustrados propios",
+    "Marionetas o figuras",
+    "Mapa del universo narrativo",
+    "Tarjetas de retos"
+  ],
+  "evaluacion": "Registro de intervenciones orales, producciones y estrategias usadas en cada reto.",
+  "adaptacionCentros": "Los personajes pueden acompañar temas que el centro ya tenga planificados.",
+  "enlaces": [
+    {
+      "texto": "Leer la demostración de cuento interactivo",
+      "url": "/demos/la-semilla-que-esperaba/"
+    }
+  ]
+}

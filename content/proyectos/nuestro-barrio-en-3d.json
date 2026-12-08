@@ -1,0 +1,48 @@
+{
+  "ejemplo": true,
+  "titulo": "Nuestro barrio en 3D",
+  "fecha": "2026-11-22",
+  "etapa": [
+    "primaria"
+  ],
+  "nivel": "3.er ciclo",
+  "edad": "10-12 años",
+  "area": "Interdisciplinar",
+  "duracion": "6 a 8 sesiones",
+  "categorias": [
+    "primaria:proyectos-interdisciplinares",
+    "primaria:competencia-digital"
+  ],
+  "temas": [
+    "abp",
+    "competencia-digital",
+    "recursos-tecnologicos"
+  ],
+  "herramienta": "delightex",
+  "etiquetas": [
+    "proyectos",
+    "3D",
+    "entorno"
+  ],
+  "resumen": "El alumnado investiga su entorno y lo recrea en una escena virtual.",
+  "descripcion": "Cada equipo elige un lugar del barrio, lo documenta y lo representa con una escena interactiva.",
+  "objetivos": [
+    "Investigar el entorno próximo.",
+    "Representar espacios y comunicar información."
+  ],
+  "materiales": [
+    "Dispositivos",
+    "Plano del barrio",
+    "Cuaderno de notas"
+  ],
+  "metodologia": "Aprendizaje basado en proyectos.",
+  "desarrollo": "1. Elegir el lugar.\n2. Documentarse.\n3. Bocetar la escena.\n4. Construirla.\n5. Presentarla al grupo.",
+  "resultados": "Ejemplo sin resultados: complétalo cuando el proyecto se haya realizado.",
+  "enlaces": [
+    {
+      "texto": "Web de Delightex",
+      "url": "https://www.delightex.com/"
+    }
+  ],
+  "borrador": true
+}
