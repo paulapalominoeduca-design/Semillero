@@ -1,0 +1,77 @@
+{
+  "titulo": "La caja de diez",
+  "fecha": "2026-12-08",
+  "borrador": false,
+  "ejemplo": false,
+  "resumen": "Material manipulativo para descubrir las cantidades, representar números y explorar diferentes formas de construir el diez. Incluye marcos de diez y tarjetas numéricas para experimentar con semillas, garbanzos o pequeños objetos.",
+  "portadaAlt": "Dos marcos de diez vacíos y tarjetas recortables con los números del 0 al 10 para representar cantidades mediante objetos.",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "categorias": [
+    "infantil:logico-matematica",
+    "primaria:matematicas"
+  ],
+  "temas": [
+    "metodologias-activas"
+  ],
+  "etiquetas": [
+    "matemáticas manipulativas",
+    "sentido numérico",
+    "números",
+    "descomposición numérica",
+    "composición del diez",
+    "conteo",
+    "aprendizaje manipulativo"
+  ],
+  "lineas": [
+    "creative-resources"
+  ],
+  "revision": false,
+  "destacado": false,
+  "tipo": "imprimibles",
+  "colecciones": [
+    "matematicas-manipulativas"
+  ],
+  "edades": [
+    "4-5",
+    "5-6",
+    "6-8"
+  ],
+  "finalidades": [
+    "introducir",
+    "investigar",
+    "practicar"
+  ],
+  "utilidad": "Permite visualizar cantidades y comprender las relaciones numéricas mediante la manipulación de objetos. Favorece el conteo, la subitización, la composición y descomposición del diez y la iniciación a la suma, respetando los diferentes ritmos de aprendizaje.",
+  "lamina": "/media/imagenes/lamina-caja-de-diez.webp",
+  "nivel": "Segundo y tercer curso de Educación Infantil y primer ciclo de Educación Primaria",
+  "edad": "4-7 años",
+  "area": "Descubrimiento y exploración del entorno",
+  "duracion": "15-20 minutos por propuesta (orientativa y adaptable)",
+  "descripcion": "Material imprimible compuesto por dos marcos de diez y tarjetas numéricas del 0 al 10. Permite representar cantidades utilizando elementos cotidianos como semillas, garbanzos o tapones.\n\nEl alumnado extrae una tarjeta, coloca tantos objetos como indica el número y descubre cuántos faltan para completar diez. También puede observar brevemente una cantidad representada, intentar recordarla y explorar diferentes combinaciones para construir el diez.",
+  "objetivos": [
+    "Reconocer y representar cantidades del 0 al 10.",
+    "Relacionar números y cantidades.",
+    "Desarrollar estrategias de conteo y reconocimiento visual de cantidades.",
+    "Comprender la composición y descomposición del número diez.",
+    "Explorar diferentes combinaciones numéricas.",
+    "Iniciarse en la suma mediante experiencias manipulativas."
+  ],
+  "competencias": "- Identificar y utilizar los números en situaciones de la vida cotidiana.\n- Establecer relaciones entre cantidades, números y sus representaciones.\n- Desarrollar estrategias de razonamiento y resolución de pequeños problemas matemáticos.\n- Explorar las posibilidades de composición y descomposición de cantidades mediante materiales manipulativos.",
+  "saberes": "- Conteo y representación de cantidades.\n- Asociación entre grafía numérica y cantidad.\n- Relaciones de orden y equivalencia entre números.\n- Composición y descomposición de cantidades hasta diez.\n- Iniciación a la suma.\n- Uso de materiales manipulativos para explorar relaciones matemáticas.",
+  "materiales": [
+    "Ficha imprimible con los marcos de diez",
+    "Tarjetas numéricas del 0 al 10",
+    "Semillas, garbanzos, tapones u otros objetos manipulativos de tamaño seguro",
+    "Bandejas o recipientes para organizar los materiales"
+  ],
+  "desarrollo": "1. Presentación: se muestran los marcos de diez y se explica que servirán para representar diferentes cantidades.\n2. Representación: el alumnado extrae una tarjeta numérica y coloca en el marco tantos objetos como indica el número.\n3. Composición del diez: observa los espacios vacíos y descubre cuántos elementos necesita añadir para completar el marco.\n4. Memoria visual: se presenta una cantidad durante unos segundos, se tapa y se invita a recordar cuántos objetos había y cómo estaban distribuidos.\n5. Exploración de combinaciones: se utilizan los dos marcos para representar cantidades que, juntas, permiten construir el diez y explorar diferentes formas de composición.\n\nSe puede comenzar utilizando únicamente la fila superior del marco para trabajar cantidades hasta cinco.",
+  "adaptaciones": "- Comenzar con cantidades pequeñas y ampliar progresivamente el rango numérico.\n- Utilizar objetos grandes y fáciles de manipular.\n- Incorporar tarjetas con representaciones visuales de las cantidades.\n- Ofrecer apoyo mediante el conteo acompañado y el modelado.\n- Facilitar marcos ampliados para mejorar la accesibilidad visual y manipulativa.\n- Permitir responder colocando objetos, señalando o verbalizando.\n- Ajustar la cantidad de elementos y el tiempo de observación a las necesidades individuales.",
+  "archivos": [
+    {
+      "archivo": "/media/documentos/caja-de-diez.pdf"
+    }
+  ]
+}
