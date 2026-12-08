@@ -1,15 +1,12 @@
 {
-  "ejemplo": true,
   "titulo": "Organizador: sé, quiero saber, he aprendido",
   "fecha": "2026-11-30",
-  "destacado": false,
-  "tipo": "organizadores-graficos",
+  "borrador": false,
+  "ejemplo": false,
+  "resumen": "Tres columnas para activar ideas previas y cerrar una investigación.",
   "etapa": [
     "primaria"
   ],
-  "nivel": "Todos los ciclos",
-  "edad": "7-12 años",
-  "area": "Interdisciplinar",
   "categorias": [
     "primaria:ciencias",
     "primaria:proyectos-interdisciplinares"
@@ -23,7 +20,28 @@
     "proyectos",
     "organizadores"
   ],
-  "resumen": "Tres columnas para activar ideas previas y cerrar una investigación.",
+  "lineas": [
+    "learning-design"
+  ],
+  "revision": false,
+  "destacado": false,
+  "tipo": "organizadores-graficos",
+  "colecciones": [
+    "ciencia"
+  ],
+  "edades": [
+    "6-8",
+    "8-12"
+  ],
+  "finalidades": [
+    "investigar",
+    "evaluar"
+  ],
+  "utilidad": "Deja constancia del punto de partida y de lo aprendido.",
+  "lamina": "/media/imagenes/lamina-organizador-kwl.webp",
+  "nivel": "Todos los ciclos",
+  "edad": "7-12 años",
+  "area": "Interdisciplinar",
   "descripcion": "Útil al inicio y al final de un proyecto: hace visible el recorrido del equipo.",
   "objetivos": [
     "Activar conocimientos previos.",
@@ -40,21 +58,5 @@
       "nombre": "Organizador gráfico",
       "archivo": "/media/documentos/organizador-kwl.pdf"
     }
-  ],
-  "colecciones": [
-    "ciencia"
-  ],
-  "edades": [
-    "6-8",
-    "8-12"
-  ],
-  "finalidades": [
-    "investigar",
-    "evaluar"
-  ],
-  "lineas": [
-    "learning-design"
-  ],
-  "utilidad": "Deja constancia del punto de partida y de lo aprendido.",
-  "lamina": "/media/imagenes/lamina-organizador-kwl.webp"
+  ]
 }
