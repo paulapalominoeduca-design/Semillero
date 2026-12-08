@@ -1,14 +1,12 @@
 {
-  "ejemplo": true,
   "titulo": "¿Cómo me siento hoy?",
   "fecha": "2026-12-05",
-  "destacado": true,
-  "tipo": "carteles",
+  "borrador": false,
+  "ejemplo": false,
+  "resumen": "Un cartel de asamblea para poner nombre a las emociones sin juzgarlas.",
   "etapa": [
     "infantil"
   ],
-  "edad": "3-6 años",
-  "area": "Crecimiento en armonía",
   "categorias": [
     "infantil:educacion-emocional",
     "infantil:rincones-y-ambientes"
@@ -21,7 +19,29 @@
     "asamblea",
     "apoyos visuales"
   ],
-  "resumen": "Un cartel de asamblea para poner nombre a las emociones sin juzgarlas.",
+  "lineas": [
+    "inclusive-design"
+  ],
+  "revision": false,
+  "destacado": true,
+  "tipo": "carteles",
+  "colecciones": [
+    "educacion-emocional",
+    "inclusion"
+  ],
+  "edades": [
+    "3-4",
+    "4-5",
+    "5-6"
+  ],
+  "finalidades": [
+    "autorregular",
+    "accesibilidad"
+  ],
+  "utilidad": "Ofrece un apoyo visual para comunicar un estado sin depender solo del lenguaje oral.",
+  "lamina": "/media/imagenes/lamina-semaforo-emociones.webp",
+  "edad": "3-6 años",
+  "area": "Crecimiento en armonía",
   "descripcion": "El cartel se coloca a la altura del alumnado. Cada mañana, quien quiera puede señalar cómo se siente y contarlo, o simplemente señalarlo.",
   "objetivos": [
     "Identificar y nombrar emociones básicas.",
@@ -38,23 +58,5 @@
       "nombre": "Cartel de emociones",
       "archivo": "/media/documentos/semaforo-emociones.pdf"
     }
-  ],
-  "colecciones": [
-    "educacion-emocional",
-    "inclusion"
-  ],
-  "edades": [
-    "3-4",
-    "4-5",
-    "5-6"
-  ],
-  "finalidades": [
-    "autorregular",
-    "accesibilidad"
-  ],
-  "lineas": [
-    "inclusive-design"
-  ],
-  "utilidad": "Ofrece un apoyo visual para comunicar un estado sin depender solo del lenguaje oral.",
-  "lamina": "/media/imagenes/lamina-semaforo-emociones.webp"
+  ]
 }
