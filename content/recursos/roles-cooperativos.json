@@ -1,14 +1,12 @@
 {
-  "ejemplo": true,
   "titulo": "Roles para equipos cooperativos",
   "fecha": "2026-11-27",
-  "destacado": true,
-  "tipo": "tarjetas",
+  "borrador": false,
+  "ejemplo": false,
+  "resumen": "Cuatro tarjetas para que cada miembro del equipo tenga una responsabilidad clara.",
   "etapa": [
     "primaria"
   ],
-  "edad": "6-12 años",
-  "area": "Tutoría",
   "categorias": [
     "primaria:aprendizaje-cooperativo"
   ],
@@ -21,7 +19,26 @@
     "roles",
     "convivencia"
   ],
-  "resumen": "Cuatro tarjetas para que cada miembro del equipo tenga una responsabilidad clara.",
+  "lineas": [
+    "learning-design"
+  ],
+  "revision": false,
+  "destacado": true,
+  "tipo": "tarjetas",
+  "colecciones": [
+    "juegos-de-aula"
+  ],
+  "edades": [
+    "6-8",
+    "8-12"
+  ],
+  "finalidades": [
+    "cooperar"
+  ],
+  "utilidad": "Reparte la responsabilidad y hace más equitativa la participación.",
+  "lamina": "/media/imagenes/lamina-roles-cooperativos.webp",
+  "edad": "6-12 años",
+  "area": "Tutoría",
   "descripcion": "Los roles se presentan uno a uno y rotan para que todo el alumnado practique cada función.",
   "objetivos": [
     "Asumir una responsabilidad dentro del equipo.",
@@ -36,20 +53,5 @@
       "nombre": "Tarjetas de roles",
       "archivo": "/media/documentos/roles-cooperativos.pdf"
     }
-  ],
-  "colecciones": [
-    "juegos-de-aula"
-  ],
-  "edades": [
-    "6-8",
-    "8-12"
-  ],
-  "finalidades": [
-    "cooperar"
-  ],
-  "lineas": [
-    "learning-design"
-  ],
-  "utilidad": "Reparte la responsabilidad y hace más equitativa la participación.",
-  "lamina": "/media/imagenes/lamina-roles-cooperativos.webp"
+  ]
 }
