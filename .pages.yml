@@ -1,0 +1,2699 @@
+# Configuración del editor visual (Pages CMS)
+{
+  "media": [
+    {
+      "name": "imagenes",
+      "label": "Imágenes",
+      "input": "media/imagenes",
+      "output": "/media/imagenes",
+      "extensions": [
+        "jpg",
+        "jpeg",
+        "png",
+        "webp",
+        "svg"
+      ]
+    },
+    {
+      "name": "documentos",
+      "label": "Documentos",
+      "input": "media/documentos",
+      "output": "/media/documentos",
+      "extensions": [
+        "pdf",
+        "docx",
+        "pptx",
+        "xlsx",
+        "odt",
+        "zip",
+        "png",
+        "jpg",
+        "sb3",
+        "mp3"
+      ]
+    }
+  ],
+  "content": [
+    {
+      "name": "recursos",
+      "label": "Recursos",
+      "type": "collection",
+      "path": "content/recursos",
+      "format": "json",
+      "filename": "{primary}.json",
+      "view": {
+        "fields": [
+          "titulo",
+          "fecha"
+        ],
+        "primary": "titulo",
+        "sort": [
+          "fecha",
+          "titulo"
+        ],
+        "default": {
+          "sort": "fecha",
+          "order": "desc"
+        }
+      },
+      "fields": [
+        {
+          "name": "titulo",
+          "label": "Título",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "fecha",
+          "label": "Fecha de publicación",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "borrador",
+          "label": "Borrador (no se publica)",
+          "type": "boolean"
+        },
+        {
+          "name": "ejemplo",
+          "label": "Marcar como ejemplo",
+          "type": "boolean"
+        },
+        {
+          "name": "resumen",
+          "label": "Resumen (1 o 2 frases)",
+          "type": "text",
+          "description": "Se ve en las tarjetas y en Google."
+        },
+        {
+          "name": "portada",
+          "label": "Imagen de portada (opcional: sin ella se crea una ilustración)",
+          "type": "image",
+          "options": {
+            "media": "imagenes"
+          }
+        },
+        {
+          "name": "portadaAlt",
+          "label": "Descripción de la imagen (accesibilidad)",
+          "type": "string"
+        },
+        {
+          "name": "etapa",
+          "label": "Etapa",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "infantil",
+                "label": "Educación Infantil"
+              },
+              {
+                "value": "primaria",
+                "label": "Educación Primaria"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "categorias",
+          "label": "Categorías",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "infantil:situaciones-de-aprendizaje",
+                "label": "Infantil · Situaciones de aprendizaje"
+              },
+              {
+                "value": "infantil:unidades-didacticas",
+                "label": "Infantil · Unidades didácticas"
+              },
+              {
+                "value": "infantil:proyectos-educativos",
+                "label": "Infantil · Proyectos educativos"
+              },
+              {
+                "value": "infantil:cuentos-y-narraciones",
+                "label": "Infantil · Cuentos y narraciones"
+              },
+              {
+                "value": "infantil:lectoescritura",
+                "label": "Infantil · Lectoescritura"
+              },
+              {
+                "value": "infantil:logico-matematica",
+                "label": "Infantil · Lógico-matemática"
+              },
+              {
+                "value": "infantil:educacion-emocional",
+                "label": "Infantil · Educación emocional"
+              },
+              {
+                "value": "infantil:rincones-y-ambientes",
+                "label": "Infantil · Rincones y ambientes de aprendizaje"
+              },
+              {
+                "value": "infantil:psicomotricidad",
+                "label": "Infantil · Psicomotricidad"
+              },
+              {
+                "value": "infantil:recursos-manipulativos",
+                "label": "Infantil · Recursos manipulativos"
+              },
+              {
+                "value": "infantil:atencion-a-la-diversidad",
+                "label": "Infantil · Atención a la diversidad"
+              },
+              {
+                "value": "infantil:dua",
+                "label": "Infantil · DUA"
+              },
+              {
+                "value": "primaria:proyectos-interdisciplinares",
+                "label": "Primaria · Proyectos interdisciplinares"
+              },
+              {
+                "value": "primaria:situaciones-de-aprendizaje",
+                "label": "Primaria · Situaciones de aprendizaje"
+              },
+              {
+                "value": "primaria:actividades-por-areas",
+                "label": "Primaria · Actividades por áreas"
+              },
+              {
+                "value": "primaria:lengua",
+                "label": "Primaria · Recursos de lengua"
+              },
+              {
+                "value": "primaria:matematicas",
+                "label": "Primaria · Matemáticas"
+              },
+              {
+                "value": "primaria:ciencias",
+                "label": "Primaria · Ciencias"
+              },
+              {
+                "value": "primaria:educacion-artistica",
+                "label": "Primaria · Educación artística"
+              },
+              {
+                "value": "primaria:competencia-digital",
+                "label": "Primaria · Competencia digital"
+              },
+              {
+                "value": "primaria:aprendizaje-cooperativo",
+                "label": "Primaria · Aprendizaje cooperativo"
+              },
+              {
+                "value": "primaria:gamificacion",
+                "label": "Primaria · Gamificación"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "temas",
+          "label": "Temáticas de innovación",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "pensamiento-computacional",
+                "label": "Pensamiento computacional"
+              },
+              {
+                "value": "robotica",
+                "label": "Robótica educativa"
+              },
+              {
+                "value": "inteligencia-artificial",
+                "label": "Inteligencia artificial en la educación"
+              },
+              {
+                "value": "abp",
+                "label": "Aprendizaje basado en proyectos"
+              },
+              {
+                "value": "gamificacion",
+                "label": "Gamificación"
+              },
+              {
+                "value": "aprendizaje-cooperativo",
+                "label": "Aprendizaje cooperativo"
+              },
+              {
+                "value": "metodologias-activas",
+                "label": "Metodologías activas"
+              },
+              {
+                "value": "dua",
+                "label": "Diseño Universal para el Aprendizaje"
+              },
+              {
+                "value": "competencia-digital",
+                "label": "Competencia digital"
+              },
+              {
+                "value": "recursos-tecnologicos",
+                "label": "Recursos tecnológicos"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "etiquetas",
+          "label": "Etiquetas",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "lineas",
+          "label": "Líneas del estudio",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "learning-design",
+                "label": "Learning Design"
+              },
+              {
+                "value": "edtech",
+                "label": "EdTech & Digital Innovation"
+              },
+              {
+                "value": "inclusive-design",
+                "label": "Inclusive Design"
+              },
+              {
+                "value": "creative-resources",
+                "label": "Creative Resources"
+              },
+              {
+                "value": "school-family",
+                "label": "School & Family"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "revision",
+          "label": "Borrador inicial pendiente de mi revisión (muestra aviso)",
+          "type": "boolean"
+        },
+        {
+          "name": "destacado",
+          "label": "Destacar en la portada",
+          "type": "boolean"
+        },
+        {
+          "name": "tipo",
+          "label": "Tipo de material",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "fichas",
+                "label": "Fichas"
+              },
+              {
+                "value": "plantillas",
+                "label": "Plantillas"
+              },
+              {
+                "value": "imprimibles",
+                "label": "Materiales imprimibles"
+              },
+              {
+                "value": "carteles",
+                "label": "Carteles"
+              },
+              {
+                "value": "organizadores-graficos",
+                "label": "Organizadores gráficos"
+              },
+              {
+                "value": "juegos",
+                "label": "Juegos"
+              },
+              {
+                "value": "tarjetas",
+                "label": "Tarjetas educativas"
+              },
+              {
+                "value": "manipulativos",
+                "label": "Materiales manipulativos"
+              },
+              {
+                "value": "documentos",
+                "label": "Documentos PDF"
+              },
+              {
+                "value": "propuesta",
+                "label": "Propuesta didáctica"
+              }
+            ]
+          }
+        },
+        {
+          "name": "colecciones",
+          "label": "Colecciones",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "robotica",
+                "label": "Robótica educativa"
+              },
+              {
+                "value": "pensamiento-computacional",
+                "label": "Pensamiento computacional"
+              },
+              {
+                "value": "educacion-emocional",
+                "label": "Educación emocional"
+              },
+              {
+                "value": "matematicas-manipulativas",
+                "label": "Matemáticas manipulativas"
+              },
+              {
+                "value": "lectoescritura",
+                "label": "Lectoescritura"
+              },
+              {
+                "value": "cuentos",
+                "label": "Cuentos y narrativas"
+              },
+              {
+                "value": "inclusion",
+                "label": "Inclusión y accesibilidad"
+              },
+              {
+                "value": "ciencia",
+                "label": "Ciencia y experimentación"
+              },
+              {
+                "value": "juegos-de-aula",
+                "label": "Juegos de aula"
+              },
+              {
+                "value": "recursos-digitales",
+                "label": "Recursos digitales"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "edades",
+          "label": "Edades (para filtrar)",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "3-4",
+                "label": "3-4 años"
+              },
+              {
+                "value": "4-5",
+                "label": "4-5 años"
+              },
+              {
+                "value": "5-6",
+                "label": "5-6 años"
+              },
+              {
+                "value": "6-8",
+                "label": "6-8 años (primer ciclo)"
+              },
+              {
+                "value": "8-12",
+                "label": "8-12 años"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "finalidades",
+          "label": "Finalidad educativa",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "introducir",
+                "label": "Introducir un aprendizaje"
+              },
+              {
+                "value": "practicar",
+                "label": "Practicar y consolidar"
+              },
+              {
+                "value": "investigar",
+                "label": "Investigar y crear"
+              },
+              {
+                "value": "cooperar",
+                "label": "Cooperar y convivir"
+              },
+              {
+                "value": "autorregular",
+                "label": "Autorregularse"
+              },
+              {
+                "value": "evaluar",
+                "label": "Observar y evaluar"
+              },
+              {
+                "value": "accesibilidad",
+                "label": "Facilitar el acceso"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "utilidad",
+          "label": "Utilidad pedagógica",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "lamina",
+          "label": "Imagen del material (se muestra como una hoja)",
+          "type": "image",
+          "options": {
+            "media": "imagenes"
+          }
+        },
+        {
+          "name": "nivel",
+          "label": "Nivel o curso",
+          "type": "string"
+        },
+        {
+          "name": "edad",
+          "label": "Edad recomendada",
+          "type": "string"
+        },
+        {
+          "name": "area",
+          "label": "Área",
+          "type": "select",
+          "options": {
+            "values": [
+              "Lengua",
+              "Matemáticas",
+              "Ciencias",
+              "Educación artística",
+              "Educación Física",
+              "Lengua extranjera",
+              "Tutoría",
+              "Crecimiento en armonía",
+              "Descubrimiento y exploración del entorno",
+              "Comunicación y representación de la realidad",
+              "Interdisciplinar"
+            ]
+          }
+        },
+        {
+          "name": "duracion",
+          "label": "Duración",
+          "type": "string"
+        },
+        {
+          "name": "herramienta",
+          "label": "Herramienta digital",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "genially",
+                "label": "Genially"
+              },
+              {
+                "value": "scratch",
+                "label": "Scratch"
+              },
+              {
+                "value": "bee-bot",
+                "label": "Bee-Bot"
+              },
+              {
+                "value": "delightex",
+                "label": "Delightex"
+              },
+              {
+                "value": "canva",
+                "label": "Canva"
+              },
+              {
+                "value": "creacion-digital",
+                "label": "Creación digital"
+              },
+              {
+                "value": "juegos-interactivos",
+                "label": "Juegos interactivos"
+              }
+            ]
+          }
+        },
+        {
+          "name": "descripcion",
+          "label": "Descripción",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "objetivos",
+          "label": "Objetivos didácticos",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "competencias",
+          "label": "Competencias específicas",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "saberes",
+          "label": "Saberes básicos",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "materiales",
+          "label": "Materiales necesarios",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "desarrollo",
+          "label": "Desarrollo de la propuesta",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "adaptaciones",
+          "label": "Adaptaciones y atención a la diversidad",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "archivos",
+          "label": "Archivos descargables",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "nombre",
+              "label": "Nombre visible",
+              "type": "string"
+            },
+            {
+              "name": "archivo",
+              "label": "Archivo (máx. 25 MB)",
+              "type": "file",
+              "options": {
+                "media": "documentos"
+              }
+            }
+          ]
+        },
+        {
+          "name": "enlaces",
+          "label": "Enlaces a actividades",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "texto",
+              "label": "Texto del enlace",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "Dirección (https://…)",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "name": "galeria",
+          "label": "Fotografías",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "imagen",
+              "label": "Foto",
+              "type": "image",
+              "options": {
+                "media": "imagenes"
+              }
+            },
+            {
+              "name": "alt",
+              "label": "Descripción de la foto",
+              "type": "string"
+            },
+            {
+              "name": "pie",
+              "label": "Pie de foto",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "proyectos",
+      "label": "Proyectos",
+      "type": "collection",
+      "path": "content/proyectos",
+      "format": "json",
+      "filename": "{primary}.json",
+      "view": {
+        "fields": [
+          "titulo",
+          "fecha"
+        ],
+        "primary": "titulo",
+        "sort": [
+          "fecha",
+          "titulo"
+        ],
+        "default": {
+          "sort": "fecha",
+          "order": "desc"
+        }
+      },
+      "fields": [
+        {
+          "name": "titulo",
+          "label": "Título",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "fecha",
+          "label": "Fecha de publicación",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "borrador",
+          "label": "Borrador (no se publica)",
+          "type": "boolean"
+        },
+        {
+          "name": "ejemplo",
+          "label": "Marcar como ejemplo",
+          "type": "boolean"
+        },
+        {
+          "name": "resumen",
+          "label": "Resumen (1 o 2 frases)",
+          "type": "text",
+          "description": "Se ve en las tarjetas y en Google."
+        },
+        {
+          "name": "portada",
+          "label": "Imagen de portada (opcional: sin ella se crea una ilustración)",
+          "type": "image",
+          "options": {
+            "media": "imagenes"
+          }
+        },
+        {
+          "name": "portadaAlt",
+          "label": "Descripción de la imagen (accesibilidad)",
+          "type": "string"
+        },
+        {
+          "name": "etapa",
+          "label": "Etapa",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "infantil",
+                "label": "Educación Infantil"
+              },
+              {
+                "value": "primaria",
+                "label": "Educación Primaria"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "categorias",
+          "label": "Categorías",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "infantil:situaciones-de-aprendizaje",
+                "label": "Infantil · Situaciones de aprendizaje"
+              },
+              {
+                "value": "infantil:unidades-didacticas",
+                "label": "Infantil · Unidades didácticas"
+              },
+              {
+                "value": "infantil:proyectos-educativos",
+                "label": "Infantil · Proyectos educativos"
+              },
+              {
+                "value": "infantil:cuentos-y-narraciones",
+                "label": "Infantil · Cuentos y narraciones"
+              },
+              {
+                "value": "infantil:lectoescritura",
+                "label": "Infantil · Lectoescritura"
+              },
+              {
+                "value": "infantil:logico-matematica",
+                "label": "Infantil · Lógico-matemática"
+              },
+              {
+                "value": "infantil:educacion-emocional",
+                "label": "Infantil · Educación emocional"
+              },
+              {
+                "value": "infantil:rincones-y-ambientes",
+                "label": "Infantil · Rincones y ambientes de aprendizaje"
+              },
+              {
+                "value": "infantil:psicomotricidad",
+                "label": "Infantil · Psicomotricidad"
+              },
+              {
+                "value": "infantil:recursos-manipulativos",
+                "label": "Infantil · Recursos manipulativos"
+              },
+              {
+                "value": "infantil:atencion-a-la-diversidad",
+                "label": "Infantil · Atención a la diversidad"
+              },
+              {
+                "value": "infantil:dua",
+                "label": "Infantil · DUA"
+              },
+              {
+                "value": "primaria:proyectos-interdisciplinares",
+                "label": "Primaria · Proyectos interdisciplinares"
+              },
+              {
+                "value": "primaria:situaciones-de-aprendizaje",
+                "label": "Primaria · Situaciones de aprendizaje"
+              },
+              {
+                "value": "primaria:actividades-por-areas",
+                "label": "Primaria · Actividades por áreas"
+              },
+              {
+                "value": "primaria:lengua",
+                "label": "Primaria · Recursos de lengua"
+              },
+              {
+                "value": "primaria:matematicas",
+                "label": "Primaria · Matemáticas"
+              },
+              {
+                "value": "primaria:ciencias",
+                "label": "Primaria · Ciencias"
+              },
+              {
+                "value": "primaria:educacion-artistica",
+                "label": "Primaria · Educación artística"
+              },
+              {
+                "value": "primaria:competencia-digital",
+                "label": "Primaria · Competencia digital"
+              },
+              {
+                "value": "primaria:aprendizaje-cooperativo",
+                "label": "Primaria · Aprendizaje cooperativo"
+              },
+              {
+                "value": "primaria:gamificacion",
+                "label": "Primaria · Gamificación"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "temas",
+          "label": "Temáticas de innovación",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "pensamiento-computacional",
+                "label": "Pensamiento computacional"
+              },
+              {
+                "value": "robotica",
+                "label": "Robótica educativa"
+              },
+              {
+                "value": "inteligencia-artificial",
+                "label": "Inteligencia artificial en la educación"
+              },
+              {
+                "value": "abp",
+                "label": "Aprendizaje basado en proyectos"
+              },
+              {
+                "value": "gamificacion",
+                "label": "Gamificación"
+              },
+              {
+                "value": "aprendizaje-cooperativo",
+                "label": "Aprendizaje cooperativo"
+              },
+              {
+                "value": "metodologias-activas",
+                "label": "Metodologías activas"
+              },
+              {
+                "value": "dua",
+                "label": "Diseño Universal para el Aprendizaje"
+              },
+              {
+                "value": "competencia-digital",
+                "label": "Competencia digital"
+              },
+              {
+                "value": "recursos-tecnologicos",
+                "label": "Recursos tecnológicos"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "etiquetas",
+          "label": "Etiquetas",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "lineas",
+          "label": "Líneas del estudio",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "learning-design",
+                "label": "Learning Design"
+              },
+              {
+                "value": "edtech",
+                "label": "EdTech & Digital Innovation"
+              },
+              {
+                "value": "inclusive-design",
+                "label": "Inclusive Design"
+              },
+              {
+                "value": "creative-resources",
+                "label": "Creative Resources"
+              },
+              {
+                "value": "school-family",
+                "label": "School & Family"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "revision",
+          "label": "Borrador inicial pendiente de mi revisión (muestra aviso)",
+          "type": "boolean"
+        },
+        {
+          "name": "estado",
+          "label": "Estado de crecimiento (Semilla = idea, Brote = diseñada, Fruto = realizada)",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "semilla",
+                "label": "Semilla · Idea en desarrollo"
+              },
+              {
+                "value": "brote",
+                "label": "Brote · Propuesta diseñada"
+              },
+              {
+                "value": "fruto",
+                "label": "Fruto · Experiencia realizada"
+              }
+            ]
+          }
+        },
+        {
+          "name": "destacado",
+          "label": "Proyecto insignia",
+          "type": "boolean"
+        },
+        {
+          "name": "orden",
+          "label": "Orden (1 aparece primero)",
+          "type": "number"
+        },
+        {
+          "name": "ilustracion",
+          "label": "Ilustración propia (si no hay foto)",
+          "type": "select",
+          "options": {
+            "values": [
+              "pensamiento",
+              "historias",
+              "museo",
+              "inmersivas",
+              "emociones"
+            ]
+          }
+        },
+        {
+          "name": "nivel",
+          "label": "Nivel o curso",
+          "type": "string"
+        },
+        {
+          "name": "edad",
+          "label": "Edad recomendada",
+          "type": "string"
+        },
+        {
+          "name": "area",
+          "label": "Área",
+          "type": "select",
+          "options": {
+            "values": [
+              "Lengua",
+              "Matemáticas",
+              "Ciencias",
+              "Educación artística",
+              "Educación Física",
+              "Lengua extranjera",
+              "Tutoría",
+              "Crecimiento en armonía",
+              "Descubrimiento y exploración del entorno",
+              "Comunicación y representación de la realidad",
+              "Interdisciplinar"
+            ]
+          }
+        },
+        {
+          "name": "duracion",
+          "label": "Duración",
+          "type": "string"
+        },
+        {
+          "name": "herramienta",
+          "label": "Herramienta digital",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "genially",
+                "label": "Genially"
+              },
+              {
+                "value": "scratch",
+                "label": "Scratch"
+              },
+              {
+                "value": "bee-bot",
+                "label": "Bee-Bot"
+              },
+              {
+                "value": "delightex",
+                "label": "Delightex"
+              },
+              {
+                "value": "canva",
+                "label": "Canva"
+              },
+              {
+                "value": "creacion-digital",
+                "label": "Creación digital"
+              },
+              {
+                "value": "juegos-interactivos",
+                "label": "Juegos interactivos"
+              }
+            ]
+          }
+        },
+        {
+          "name": "descripcion",
+          "label": "Concepto",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "justificacion",
+          "label": "Justificación pedagógica",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "objetivos",
+          "label": "Objetivos",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "competencias",
+          "label": "Competencias",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "metodologia",
+          "label": "Metodología",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "desarrollo",
+          "label": "Secuencia de experiencias",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "materiales",
+          "label": "Materiales creados o necesarios",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "evaluacion",
+          "label": "Evaluación",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "adaptaciones",
+          "label": "Atención a la diversidad",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "adaptacionCentros",
+          "label": "Adaptación a otros centros",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "resultados",
+          "label": "Resultados (solo se muestran en estado Fruto)",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "galeria",
+          "label": "Fotografías",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "imagen",
+              "label": "Foto",
+              "type": "image",
+              "options": {
+                "media": "imagenes"
+              }
+            },
+            {
+              "name": "alt",
+              "label": "Descripción de la foto",
+              "type": "string"
+            },
+            {
+              "name": "pie",
+              "label": "Pie de foto",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "name": "archivos",
+          "label": "Archivos descargables",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "nombre",
+              "label": "Nombre visible",
+              "type": "string"
+            },
+            {
+              "name": "archivo",
+              "label": "Archivo (máx. 25 MB)",
+              "type": "file",
+              "options": {
+                "media": "documentos"
+              }
+            }
+          ]
+        },
+        {
+          "name": "enlaces",
+          "label": "Enlaces a actividades",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "texto",
+              "label": "Texto del enlace",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "Dirección (https://…)",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "experimentos",
+      "label": "Laboratorio de Ideas",
+      "type": "collection",
+      "path": "content/experimentos",
+      "format": "json",
+      "filename": "{primary}.json",
+      "view": {
+        "fields": [
+          "titulo",
+          "fecha"
+        ],
+        "primary": "titulo",
+        "sort": [
+          "fecha",
+          "titulo"
+        ],
+        "default": {
+          "sort": "fecha",
+          "order": "desc"
+        }
+      },
+      "fields": [
+        {
+          "name": "titulo",
+          "label": "Título",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "fecha",
+          "label": "Fecha de publicación",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "borrador",
+          "label": "Borrador (no se publica)",
+          "type": "boolean"
+        },
+        {
+          "name": "ejemplo",
+          "label": "Marcar como ejemplo",
+          "type": "boolean"
+        },
+        {
+          "name": "resumen",
+          "label": "Resumen (1 o 2 frases)",
+          "type": "text",
+          "description": "Se ve en las tarjetas y en Google."
+        },
+        {
+          "name": "portada",
+          "label": "Imagen de portada (opcional: sin ella se crea una ilustración)",
+          "type": "image",
+          "options": {
+            "media": "imagenes"
+          }
+        },
+        {
+          "name": "portadaAlt",
+          "label": "Descripción de la imagen (accesibilidad)",
+          "type": "string"
+        },
+        {
+          "name": "etapa",
+          "label": "Etapa",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "infantil",
+                "label": "Educación Infantil"
+              },
+              {
+                "value": "primaria",
+                "label": "Educación Primaria"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "categorias",
+          "label": "Categorías",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "infantil:situaciones-de-aprendizaje",
+                "label": "Infantil · Situaciones de aprendizaje"
+              },
+              {
+                "value": "infantil:unidades-didacticas",
+                "label": "Infantil · Unidades didácticas"
+              },
+              {
+                "value": "infantil:proyectos-educativos",
+                "label": "Infantil · Proyectos educativos"
+              },
+              {
+                "value": "infantil:cuentos-y-narraciones",
+                "label": "Infantil · Cuentos y narraciones"
+              },
+              {
+                "value": "infantil:lectoescritura",
+                "label": "Infantil · Lectoescritura"
+              },
+              {
+                "value": "infantil:logico-matematica",
+                "label": "Infantil · Lógico-matemática"
+              },
+              {
+                "value": "infantil:educacion-emocional",
+                "label": "Infantil · Educación emocional"
+              },
+              {
+                "value": "infantil:rincones-y-ambientes",
+                "label": "Infantil · Rincones y ambientes de aprendizaje"
+              },
+              {
+                "value": "infantil:psicomotricidad",
+                "label": "Infantil · Psicomotricidad"
+              },
+              {
+                "value": "infantil:recursos-manipulativos",
+                "label": "Infantil · Recursos manipulativos"
+              },
+              {
+                "value": "infantil:atencion-a-la-diversidad",
+                "label": "Infantil · Atención a la diversidad"
+              },
+              {
+                "value": "infantil:dua",
+                "label": "Infantil · DUA"
+              },
+              {
+                "value": "primaria:proyectos-interdisciplinares",
+                "label": "Primaria · Proyectos interdisciplinares"
+              },
+              {
+                "value": "primaria:situaciones-de-aprendizaje",
+                "label": "Primaria · Situaciones de aprendizaje"
+              },
+              {
+                "value": "primaria:actividades-por-areas",
+                "label": "Primaria · Actividades por áreas"
+              },
+              {
+                "value": "primaria:lengua",
+                "label": "Primaria · Recursos de lengua"
+              },
+              {
+                "value": "primaria:matematicas",
+                "label": "Primaria · Matemáticas"
+              },
+              {
+                "value": "primaria:ciencias",
+                "label": "Primaria · Ciencias"
+              },
+              {
+                "value": "primaria:educacion-artistica",
+                "label": "Primaria · Educación artística"
+              },
+              {
+                "value": "primaria:competencia-digital",
+                "label": "Primaria · Competencia digital"
+              },
+              {
+                "value": "primaria:aprendizaje-cooperativo",
+                "label": "Primaria · Aprendizaje cooperativo"
+              },
+              {
+                "value": "primaria:gamificacion",
+                "label": "Primaria · Gamificación"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "temas",
+          "label": "Temáticas de innovación",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "pensamiento-computacional",
+                "label": "Pensamiento computacional"
+              },
+              {
+                "value": "robotica",
+                "label": "Robótica educativa"
+              },
+              {
+                "value": "inteligencia-artificial",
+                "label": "Inteligencia artificial en la educación"
+              },
+              {
+                "value": "abp",
+                "label": "Aprendizaje basado en proyectos"
+              },
+              {
+                "value": "gamificacion",
+                "label": "Gamificación"
+              },
+              {
+                "value": "aprendizaje-cooperativo",
+                "label": "Aprendizaje cooperativo"
+              },
+              {
+                "value": "metodologias-activas",
+                "label": "Metodologías activas"
+              },
+              {
+                "value": "dua",
+                "label": "Diseño Universal para el Aprendizaje"
+              },
+              {
+                "value": "competencia-digital",
+                "label": "Competencia digital"
+              },
+              {
+                "value": "recursos-tecnologicos",
+                "label": "Recursos tecnológicos"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "etiquetas",
+          "label": "Etiquetas",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "lineas",
+          "label": "Líneas del estudio",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "learning-design",
+                "label": "Learning Design"
+              },
+              {
+                "value": "edtech",
+                "label": "EdTech & Digital Innovation"
+              },
+              {
+                "value": "inclusive-design",
+                "label": "Inclusive Design"
+              },
+              {
+                "value": "creative-resources",
+                "label": "Creative Resources"
+              },
+              {
+                "value": "school-family",
+                "label": "School & Family"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "revision",
+          "label": "Borrador inicial pendiente de mi revisión (muestra aviso)",
+          "type": "boolean"
+        },
+        {
+          "name": "estado",
+          "label": "Estado de crecimiento (Semilla = idea, Brote = diseñada, Fruto = realizada)",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "semilla",
+                "label": "Semilla · Idea en desarrollo"
+              },
+              {
+                "value": "brote",
+                "label": "Brote · Propuesta diseñada"
+              },
+              {
+                "value": "fruto",
+                "label": "Fruto · Experiencia realizada"
+              }
+            ]
+          }
+        },
+        {
+          "name": "orden",
+          "label": "Orden (1 aparece primero)",
+          "type": "number"
+        },
+        {
+          "name": "nivel",
+          "label": "Nivel o curso",
+          "type": "string"
+        },
+        {
+          "name": "edad",
+          "label": "Edad recomendada",
+          "type": "string"
+        },
+        {
+          "name": "area",
+          "label": "Área",
+          "type": "select",
+          "options": {
+            "values": [
+              "Lengua",
+              "Matemáticas",
+              "Ciencias",
+              "Educación artística",
+              "Educación Física",
+              "Lengua extranjera",
+              "Tutoría",
+              "Crecimiento en armonía",
+              "Descubrimiento y exploración del entorno",
+              "Comunicación y representación de la realidad",
+              "Interdisciplinar"
+            ]
+          }
+        },
+        {
+          "name": "duracion",
+          "label": "Duración",
+          "type": "string"
+        },
+        {
+          "name": "herramienta",
+          "label": "Herramienta digital",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "genially",
+                "label": "Genially"
+              },
+              {
+                "value": "scratch",
+                "label": "Scratch"
+              },
+              {
+                "value": "bee-bot",
+                "label": "Bee-Bot"
+              },
+              {
+                "value": "delightex",
+                "label": "Delightex"
+              },
+              {
+                "value": "canva",
+                "label": "Canva"
+              },
+              {
+                "value": "creacion-digital",
+                "label": "Creación digital"
+              },
+              {
+                "value": "juegos-interactivos",
+                "label": "Juegos interactivos"
+              }
+            ]
+          }
+        },
+        {
+          "name": "problema",
+          "label": "Problema o necesidad",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "idea",
+          "label": "Idea innovadora",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "objetivos",
+          "label": "Objetivos",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "competencias",
+          "label": "Competencias",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "materiales",
+          "label": "Materiales",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "descripcion",
+          "label": "Presentación (opcional)",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "desarrollo",
+          "label": "Paso a paso",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "evaluacion",
+          "label": "Evaluación y evidencias",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "mejoras",
+          "label": "Mejoras y adaptaciones",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "galeria",
+          "label": "Fotografías",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "imagen",
+              "label": "Foto",
+              "type": "image",
+              "options": {
+                "media": "imagenes"
+              }
+            },
+            {
+              "name": "alt",
+              "label": "Descripción de la foto",
+              "type": "string"
+            },
+            {
+              "name": "pie",
+              "label": "Pie de foto",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "name": "archivos",
+          "label": "Archivos descargables",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "nombre",
+              "label": "Nombre visible",
+              "type": "string"
+            },
+            {
+              "name": "archivo",
+              "label": "Archivo (máx. 25 MB)",
+              "type": "file",
+              "options": {
+                "media": "documentos"
+              }
+            }
+          ]
+        },
+        {
+          "name": "enlaces",
+          "label": "Enlaces a actividades",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "texto",
+              "label": "Texto del enlace",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "Dirección (https://…)",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "demos",
+      "label": "Demostraciones",
+      "type": "collection",
+      "path": "content/demos",
+      "format": "json",
+      "filename": "{primary}.json",
+      "view": {
+        "fields": [
+          "titulo",
+          "fecha"
+        ],
+        "primary": "titulo",
+        "sort": [
+          "fecha",
+          "titulo"
+        ],
+        "default": {
+          "sort": "fecha",
+          "order": "desc"
+        }
+      },
+      "fields": [
+        {
+          "name": "titulo",
+          "label": "Título",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "fecha",
+          "label": "Fecha de publicación",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "borrador",
+          "label": "Borrador (no se publica)",
+          "type": "boolean"
+        },
+        {
+          "name": "ejemplo",
+          "label": "Marcar como ejemplo",
+          "type": "boolean"
+        },
+        {
+          "name": "resumen",
+          "label": "Resumen (1 o 2 frases)",
+          "type": "text",
+          "description": "Se ve en las tarjetas y en Google."
+        },
+        {
+          "name": "portada",
+          "label": "Imagen de portada (opcional: sin ella se crea una ilustración)",
+          "type": "image",
+          "options": {
+            "media": "imagenes"
+          }
+        },
+        {
+          "name": "portadaAlt",
+          "label": "Descripción de la imagen (accesibilidad)",
+          "type": "string"
+        },
+        {
+          "name": "etapa",
+          "label": "Etapa",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "infantil",
+                "label": "Educación Infantil"
+              },
+              {
+                "value": "primaria",
+                "label": "Educación Primaria"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "categorias",
+          "label": "Categorías",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "infantil:situaciones-de-aprendizaje",
+                "label": "Infantil · Situaciones de aprendizaje"
+              },
+              {
+                "value": "infantil:unidades-didacticas",
+                "label": "Infantil · Unidades didácticas"
+              },
+              {
+                "value": "infantil:proyectos-educativos",
+                "label": "Infantil · Proyectos educativos"
+              },
+              {
+                "value": "infantil:cuentos-y-narraciones",
+                "label": "Infantil · Cuentos y narraciones"
+              },
+              {
+                "value": "infantil:lectoescritura",
+                "label": "Infantil · Lectoescritura"
+              },
+              {
+                "value": "infantil:logico-matematica",
+                "label": "Infantil · Lógico-matemática"
+              },
+              {
+                "value": "infantil:educacion-emocional",
+                "label": "Infantil · Educación emocional"
+              },
+              {
+                "value": "infantil:rincones-y-ambientes",
+                "label": "Infantil · Rincones y ambientes de aprendizaje"
+              },
+              {
+                "value": "infantil:psicomotricidad",
+                "label": "Infantil · Psicomotricidad"
+              },
+              {
+                "value": "infantil:recursos-manipulativos",
+                "label": "Infantil · Recursos manipulativos"
+              },
+              {
+                "value": "infantil:atencion-a-la-diversidad",
+                "label": "Infantil · Atención a la diversidad"
+              },
+              {
+                "value": "infantil:dua",
+                "label": "Infantil · DUA"
+              },
+              {
+                "value": "primaria:proyectos-interdisciplinares",
+                "label": "Primaria · Proyectos interdisciplinares"
+              },
+              {
+                "value": "primaria:situaciones-de-aprendizaje",
+                "label": "Primaria · Situaciones de aprendizaje"
+              },
+              {
+                "value": "primaria:actividades-por-areas",
+                "label": "Primaria · Actividades por áreas"
+              },
+              {
+                "value": "primaria:lengua",
+                "label": "Primaria · Recursos de lengua"
+              },
+              {
+                "value": "primaria:matematicas",
+                "label": "Primaria · Matemáticas"
+              },
+              {
+                "value": "primaria:ciencias",
+                "label": "Primaria · Ciencias"
+              },
+              {
+                "value": "primaria:educacion-artistica",
+                "label": "Primaria · Educación artística"
+              },
+              {
+                "value": "primaria:competencia-digital",
+                "label": "Primaria · Competencia digital"
+              },
+              {
+                "value": "primaria:aprendizaje-cooperativo",
+                "label": "Primaria · Aprendizaje cooperativo"
+              },
+              {
+                "value": "primaria:gamificacion",
+                "label": "Primaria · Gamificación"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "temas",
+          "label": "Temáticas de innovación",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "pensamiento-computacional",
+                "label": "Pensamiento computacional"
+              },
+              {
+                "value": "robotica",
+                "label": "Robótica educativa"
+              },
+              {
+                "value": "inteligencia-artificial",
+                "label": "Inteligencia artificial en la educación"
+              },
+              {
+                "value": "abp",
+                "label": "Aprendizaje basado en proyectos"
+              },
+              {
+                "value": "gamificacion",
+                "label": "Gamificación"
+              },
+              {
+                "value": "aprendizaje-cooperativo",
+                "label": "Aprendizaje cooperativo"
+              },
+              {
+                "value": "metodologias-activas",
+                "label": "Metodologías activas"
+              },
+              {
+                "value": "dua",
+                "label": "Diseño Universal para el Aprendizaje"
+              },
+              {
+                "value": "competencia-digital",
+                "label": "Competencia digital"
+              },
+              {
+                "value": "recursos-tecnologicos",
+                "label": "Recursos tecnológicos"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "etiquetas",
+          "label": "Etiquetas",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "lineas",
+          "label": "Líneas del estudio",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "learning-design",
+                "label": "Learning Design"
+              },
+              {
+                "value": "edtech",
+                "label": "EdTech & Digital Innovation"
+              },
+              {
+                "value": "inclusive-design",
+                "label": "Inclusive Design"
+              },
+              {
+                "value": "creative-resources",
+                "label": "Creative Resources"
+              },
+              {
+                "value": "school-family",
+                "label": "School & Family"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "revision",
+          "label": "Borrador inicial pendiente de mi revisión (muestra aviso)",
+          "type": "boolean"
+        },
+        {
+          "name": "orden",
+          "label": "Orden (1 aparece primero)",
+          "type": "number"
+        },
+        {
+          "name": "tipo",
+          "label": "Tipo",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "juego",
+                "label": "Juegos interactivos"
+              },
+              {
+                "value": "pensamiento",
+                "label": "Pensamiento computacional"
+              },
+              {
+                "value": "cuento",
+                "label": "Cuentos interactivos"
+              },
+              {
+                "value": "genially",
+                "label": "Experiencias Genially"
+              },
+              {
+                "value": "delightex",
+                "label": "Escenarios 3D en Delightex"
+              },
+              {
+                "value": "scratch",
+                "label": "Demostraciones de Scratch"
+              }
+            ]
+          }
+        },
+        {
+          "name": "finalidad",
+          "label": "Finalidad educativa",
+          "type": "text"
+        },
+        {
+          "name": "edad",
+          "label": "Edad recomendada",
+          "type": "string"
+        },
+        {
+          "name": "enlace",
+          "label": "Enlace a la demostración (https://…)",
+          "type": "string"
+        },
+        {
+          "name": "incrustar",
+          "label": "Dirección para insertar (Genially, Scratch o Delightex)",
+          "type": "string"
+        },
+        {
+          "name": "juego",
+          "label": "Juego interno (no tocar)",
+          "type": "string"
+        },
+        {
+          "name": "ilustracion",
+          "label": "Ilustración interna (no tocar)",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "publicaciones",
+      "label": "Revista",
+      "type": "collection",
+      "path": "content/publicaciones",
+      "format": "json",
+      "filename": "{primary}.json",
+      "view": {
+        "fields": [
+          "titulo",
+          "fecha"
+        ],
+        "primary": "titulo",
+        "sort": [
+          "fecha",
+          "titulo"
+        ],
+        "default": {
+          "sort": "fecha",
+          "order": "desc"
+        }
+      },
+      "fields": [
+        {
+          "name": "titulo",
+          "label": "Título",
+          "type": "string",
+          "required": true
+        },
+        {
+          "name": "fecha",
+          "label": "Fecha de publicación",
+          "type": "date",
+          "required": true
+        },
+        {
+          "name": "borrador",
+          "label": "Borrador (no se publica)",
+          "type": "boolean"
+        },
+        {
+          "name": "ejemplo",
+          "label": "Marcar como ejemplo",
+          "type": "boolean"
+        },
+        {
+          "name": "resumen",
+          "label": "Resumen (1 o 2 frases)",
+          "type": "text",
+          "description": "Se ve en las tarjetas y en Google."
+        },
+        {
+          "name": "portada",
+          "label": "Imagen de portada (opcional: sin ella se crea una ilustración)",
+          "type": "image",
+          "options": {
+            "media": "imagenes"
+          }
+        },
+        {
+          "name": "portadaAlt",
+          "label": "Descripción de la imagen (accesibilidad)",
+          "type": "string"
+        },
+        {
+          "name": "etapa",
+          "label": "Etapa",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "infantil",
+                "label": "Educación Infantil"
+              },
+              {
+                "value": "primaria",
+                "label": "Educación Primaria"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "categorias",
+          "label": "Categorías",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "infantil:situaciones-de-aprendizaje",
+                "label": "Infantil · Situaciones de aprendizaje"
+              },
+              {
+                "value": "infantil:unidades-didacticas",
+                "label": "Infantil · Unidades didácticas"
+              },
+              {
+                "value": "infantil:proyectos-educativos",
+                "label": "Infantil · Proyectos educativos"
+              },
+              {
+                "value": "infantil:cuentos-y-narraciones",
+                "label": "Infantil · Cuentos y narraciones"
+              },
+              {
+                "value": "infantil:lectoescritura",
+                "label": "Infantil · Lectoescritura"
+              },
+              {
+                "value": "infantil:logico-matematica",
+                "label": "Infantil · Lógico-matemática"
+              },
+              {
+                "value": "infantil:educacion-emocional",
+                "label": "Infantil · Educación emocional"
+              },
+              {
+                "value": "infantil:rincones-y-ambientes",
+                "label": "Infantil · Rincones y ambientes de aprendizaje"
+              },
+              {
+                "value": "infantil:psicomotricidad",
+                "label": "Infantil · Psicomotricidad"
+              },
+              {
+                "value": "infantil:recursos-manipulativos",
+                "label": "Infantil · Recursos manipulativos"
+              },
+              {
+                "value": "infantil:atencion-a-la-diversidad",
+                "label": "Infantil · Atención a la diversidad"
+              },
+              {
+                "value": "infantil:dua",
+                "label": "Infantil · DUA"
+              },
+              {
+                "value": "primaria:proyectos-interdisciplinares",
+                "label": "Primaria · Proyectos interdisciplinares"
+              },
+              {
+                "value": "primaria:situaciones-de-aprendizaje",
+                "label": "Primaria · Situaciones de aprendizaje"
+              },
+              {
+                "value": "primaria:actividades-por-areas",
+                "label": "Primaria · Actividades por áreas"
+              },
+              {
+                "value": "primaria:lengua",
+                "label": "Primaria · Recursos de lengua"
+              },
+              {
+                "value": "primaria:matematicas",
+                "label": "Primaria · Matemáticas"
+              },
+              {
+                "value": "primaria:ciencias",
+                "label": "Primaria · Ciencias"
+              },
+              {
+                "value": "primaria:educacion-artistica",
+                "label": "Primaria · Educación artística"
+              },
+              {
+                "value": "primaria:competencia-digital",
+                "label": "Primaria · Competencia digital"
+              },
+              {
+                "value": "primaria:aprendizaje-cooperativo",
+                "label": "Primaria · Aprendizaje cooperativo"
+              },
+              {
+                "value": "primaria:gamificacion",
+                "label": "Primaria · Gamificación"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "temas",
+          "label": "Temáticas de innovación",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "pensamiento-computacional",
+                "label": "Pensamiento computacional"
+              },
+              {
+                "value": "robotica",
+                "label": "Robótica educativa"
+              },
+              {
+                "value": "inteligencia-artificial",
+                "label": "Inteligencia artificial en la educación"
+              },
+              {
+                "value": "abp",
+                "label": "Aprendizaje basado en proyectos"
+              },
+              {
+                "value": "gamificacion",
+                "label": "Gamificación"
+              },
+              {
+                "value": "aprendizaje-cooperativo",
+                "label": "Aprendizaje cooperativo"
+              },
+              {
+                "value": "metodologias-activas",
+                "label": "Metodologías activas"
+              },
+              {
+                "value": "dua",
+                "label": "Diseño Universal para el Aprendizaje"
+              },
+              {
+                "value": "competencia-digital",
+                "label": "Competencia digital"
+              },
+              {
+                "value": "recursos-tecnologicos",
+                "label": "Recursos tecnológicos"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "etiquetas",
+          "label": "Etiquetas",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "lineas",
+          "label": "Líneas del estudio",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "learning-design",
+                "label": "Learning Design"
+              },
+              {
+                "value": "edtech",
+                "label": "EdTech & Digital Innovation"
+              },
+              {
+                "value": "inclusive-design",
+                "label": "Inclusive Design"
+              },
+              {
+                "value": "creative-resources",
+                "label": "Creative Resources"
+              },
+              {
+                "value": "school-family",
+                "label": "School & Family"
+              }
+            ],
+            "multiple": true
+          }
+        },
+        {
+          "name": "revision",
+          "label": "Borrador inicial pendiente de mi revisión (muestra aviso)",
+          "type": "boolean"
+        },
+        {
+          "name": "seccion",
+          "label": "Tema de la revista",
+          "type": "select",
+          "options": {
+            "values": [
+              {
+                "value": "metodologias",
+                "label": "Metodologías"
+              },
+              {
+                "value": "neuroeducacion",
+                "label": "Neuroeducación"
+              },
+              {
+                "value": "tecnologia",
+                "label": "Tecnología educativa"
+              },
+              {
+                "value": "ia",
+                "label": "Inteligencia artificial"
+              },
+              {
+                "value": "infantil",
+                "label": "Educación Infantil"
+              },
+              {
+                "value": "inclusion",
+                "label": "Inclusión"
+              },
+              {
+                "value": "evaluacion",
+                "label": "Evaluación formativa"
+              },
+              {
+                "value": "pensamiento-computacional",
+                "label": "Pensamiento computacional"
+              }
+            ]
+          }
+        },
+        {
+          "name": "descripcion",
+          "label": "Texto del artículo",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "galeria",
+          "label": "Fotografías",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "imagen",
+              "label": "Foto",
+              "type": "image",
+              "options": {
+                "media": "imagenes"
+              }
+            },
+            {
+              "name": "alt",
+              "label": "Descripción de la foto",
+              "type": "string"
+            },
+            {
+              "name": "pie",
+              "label": "Pie de foto",
+              "type": "string"
+            }
+          ]
+        },
+        {
+          "name": "archivos",
+          "label": "Archivos descargables",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "nombre",
+              "label": "Nombre visible",
+              "type": "string"
+            },
+            {
+              "name": "archivo",
+              "label": "Archivo (máx. 25 MB)",
+              "type": "file",
+              "options": {
+                "media": "documentos"
+              }
+            }
+          ]
+        },
+        {
+          "name": "enlaces",
+          "label": "Enlaces a actividades",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "texto",
+              "label": "Texto del enlace",
+              "type": "string"
+            },
+            {
+              "name": "url",
+              "label": "Dirección (https://…)",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "centros",
+      "label": "Colaborar",
+      "type": "file",
+      "path": "content/centros.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "titular",
+          "label": "Titular",
+          "type": "string"
+        },
+        {
+          "name": "intro",
+          "label": "Introducción",
+          "type": "text"
+        },
+        {
+          "name": "propuestas",
+          "label": "Propuestas",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "titulo",
+              "label": "Título",
+              "type": "string"
+            },
+            {
+              "name": "detalle",
+              "label": "Detalle",
+              "type": "text"
+            },
+            {
+              "name": "entrega",
+              "label": "Qué podríamos preparar",
+              "type": "text"
+            },
+            {
+              "name": "enlace",
+              "label": "Enlace a trabajo relacionado",
+              "type": "string"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ajustes",
+      "label": "Ajustes de la web",
+      "type": "file",
+      "path": "content/ajustes.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "nombre",
+          "label": "Nombre de la web",
+          "type": "string"
+        },
+        {
+          "name": "autora",
+          "label": "Autora (aparece al pie)",
+          "type": "string"
+        },
+        {
+          "name": "fotoPortada",
+          "label": "Foto de portada (opcional, sustituye a la ilustración)",
+          "type": "image",
+          "options": {
+            "media": "imagenes"
+          }
+        },
+        {
+          "name": "fotoPortadaAlt",
+          "label": "Descripción de esa foto",
+          "type": "string"
+        },
+        {
+          "name": "lema",
+          "label": "Lema",
+          "type": "string"
+        },
+        {
+          "name": "url",
+          "label": "Dirección pública (https://….pages.dev)",
+          "type": "string"
+        },
+        {
+          "name": "descripcion",
+          "label": "Descripción para Google",
+          "type": "text"
+        },
+        {
+          "name": "titular",
+          "label": "Titular de portada",
+          "type": "string"
+        },
+        {
+          "name": "presentacion",
+          "label": "Presentación de portada",
+          "type": "text"
+        },
+        {
+          "name": "correo",
+          "label": "Correo de contacto (será público)",
+          "type": "string"
+        },
+        {
+          "name": "instagram",
+          "label": "Instagram (dirección completa)",
+          "type": "string"
+        },
+        {
+          "name": "formulario",
+          "label": "Dirección de un servicio de formularios (opcional)",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "name": "sobre",
+      "label": "Sobre mí",
+      "type": "file",
+      "path": "content/sobre-mi.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "pendiente",
+          "label": "Pendiente de completar (muestra aviso)",
+          "type": "boolean"
+        },
+        {
+          "name": "nombre",
+          "label": "Nombre",
+          "type": "string"
+        },
+        {
+          "name": "cargo",
+          "label": "Cargo o titulación",
+          "type": "string"
+        },
+        {
+          "name": "foto",
+          "label": "Foto",
+          "type": "image",
+          "options": {
+            "media": "imagenes"
+          }
+        },
+        {
+          "name": "presentacion",
+          "label": "Presentación",
+          "type": "text"
+        },
+        {
+          "name": "filosofia",
+          "label": "Filosofía educativa",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        },
+        {
+          "name": "formacion",
+          "label": "Formación",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "periodo",
+              "label": "Periodo",
+              "type": "string"
+            },
+            {
+              "name": "titulo",
+              "label": "Título",
+              "type": "string"
+            },
+            {
+              "name": "detalle",
+              "label": "Detalle",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "experiencia",
+          "label": "Experiencia",
+          "type": "object",
+          "list": true,
+          "fields": [
+            {
+              "name": "periodo",
+              "label": "Periodo",
+              "type": "string"
+            },
+            {
+              "name": "titulo",
+              "label": "Título",
+              "type": "string"
+            },
+            {
+              "name": "detalle",
+              "label": "Detalle",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "name": "especialidades",
+          "label": "Especialidades",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "competencias",
+          "label": "Competencias",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "herramientas",
+          "label": "Herramientas digitales que dominas",
+          "type": "string",
+          "list": true
+        }
+      ]
+    },
+    {
+      "name": "aviso-legal",
+      "label": "Aviso legal",
+      "type": "file",
+      "path": "content/legal/aviso-legal.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "pendiente",
+          "label": "Pendiente de revisar (muestra aviso)",
+          "type": "boolean"
+        },
+        {
+          "name": "texto",
+          "label": "Texto",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        }
+      ]
+    },
+    {
+      "name": "privacidad",
+      "label": "Privacidad",
+      "type": "file",
+      "path": "content/legal/privacidad.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "pendiente",
+          "label": "Pendiente de revisar (muestra aviso)",
+          "type": "boolean"
+        },
+        {
+          "name": "texto",
+          "label": "Texto",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        }
+      ]
+    },
+    {
+      "name": "cookies",
+      "label": "Cookies",
+      "type": "file",
+      "path": "content/legal/cookies.json",
+      "format": "json",
+      "fields": [
+        {
+          "name": "pendiente",
+          "label": "Pendiente de revisar (muestra aviso)",
+          "type": "boolean"
+        },
+        {
+          "name": "texto",
+          "label": "Texto",
+          "type": "text",
+          "description": "Línea en blanco = párrafo nuevo. \"## \" = subtítulo. \"- \" = lista. \"1. \" = pasos. **negrita**. [texto](https://enlace)"
+        }
+      ]
+    }
+  ]
+}
