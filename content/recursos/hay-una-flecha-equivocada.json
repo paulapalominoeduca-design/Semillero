@@ -1,0 +1,76 @@
+{
+  "titulo": "Hay una flecha equivocada",
+  "fecha": "2026-12-08",
+  "borrador": false,
+  "ejemplo": false,
+  "resumen": "Ficha de pensamiento computacional en la que el alumnado debe localizar instrucciones incorrectas y corregirlas para ayudar a una semilla a llegar hasta el agua. Una propuesta para iniciarse en la depuración y la resolución de problemas mediante retos visuales.",
+  "portadaAlt": "Ficha con tres cuadrículas de recorridos y secuencias de flechas en las que hay que localizar y corregir una instrucción equivocada.",
+  "etapa": [
+    "infantil",
+    "primaria"
+  ],
+  "categorias": [
+    "infantil:recursos-manipulativos"
+  ],
+  "temas": [
+    "pensamiento-computacional"
+  ],
+  "etiquetas": [
+    "pensamiento computacional",
+    "depuración",
+    "secuenciación",
+    "orientación espacial",
+    "resolución de problemas",
+    "lógica",
+    "sin pantallas"
+  ],
+  "lineas": [
+    "edtech",
+    "creative-resources"
+  ],
+  "revision": false,
+  "destacado": false,
+  "tipo": "imprimibles",
+  "colecciones": [
+    "robotica",
+    "pensamiento-computacional"
+  ],
+  "edades": [
+    "5-6",
+    "6-8"
+  ],
+  "finalidades": [
+    "practicar"
+  ],
+  "utilidad": "Favorece el razonamiento lógico y la capacidad de detectar, analizar y corregir errores en una secuencia. Permite trabajar la orientación espacial, la anticipación y la resolución de problemas de manera visual y manipulativa, sin necesidad de dispositivos electrónicos.",
+  "lamina": "/media/imagenes/lamina-flecha-equivocada.webp",
+  "nivel": "3.º de Educación Infantil y Primer ciclo de Educación Primaria.",
+  "edad": "5-6 años y primer ciclo de Primaria",
+  "area": "Descubrimiento y exploración del entorno",
+  "duracion": "15-20 minutos (orientativa)",
+  "herramienta": "bee-bot",
+  "descripcion": "Material imprimible formado por tres retos de recorridos sobre cuadrículas. En cada uno, una semilla debe llegar hasta una gota de agua siguiendo una secuencia de flechas que contiene un error.\n\nEl alumnado debe observar el recorrido, seguir las instrucciones una a una, localizar la flecha incorrecta, tacharla y dibujar la dirección adecuada para completar el camino.\n\nLa actividad permite trabajar con el dedo o una ficha sobre el papel y también trasladar las cuadrículas al suelo para realizar los recorridos corporalmente.",
+  "objetivos": [
+    "Identificar errores en secuencias de instrucciones.",
+    "Comprender y utilizar direcciones espaciales básicas.",
+    "Analizar recorridos y anticipar sus resultados.",
+    "Corregir instrucciones para alcanzar un objetivo.",
+    "Desarrollar estrategias de razonamiento lógico.",
+    "Fomentar la autonomía y la perseverancia ante pequeños retos."
+  ],
+  "competencias": "- Aplicar estrategias de razonamiento y resolución de problemas en situaciones sencillas.\n- Desarrollar habilidades lógico-matemáticas mediante la orientación espacial y la interpretación de secuencias.\n- Comunicar los pasos seguidos y explicar las decisiones tomadas durante la resolución de retos.",
+  "saberes": "- Nociones espaciales: arriba, abajo, izquierda y derecha.\n- Interpretación y seguimiento de instrucciones.\n- Secuenciación de movimientos.\n- Detección y corrección de errores (depuración).\n- Pensamiento computacional y resolución de problemas.\n- Representación gráfica de recorridos.",
+  "materiales": [
+    "Ficha imprimible",
+    "Lápiz y goma",
+    "Colores para identificar las correcciones",
+    "Fichas o elementos manipulativos para recorrer las cuadrículas (opcional)"
+  ],
+  "desarrollo": "1. Presentación del reto: se explica que una semilla necesita llegar hasta el agua, pero alguien ha introducido una instrucción equivocada en su camino.\n2. Exploración: el alumnado observa cada cuadrícula y sigue las flechas de la secuencia con el dedo o una ficha.\n3. Detección del error: identifica el momento en el que el recorrido deja de conducir correctamente hasta el objetivo.\n4. Corrección: tacha la flecha incorrecta y dibuja la dirección adecuada en el espacio destinado al camino arreglado.\n5. Puesta en común: se explican las soluciones y las estrategias utilizadas para encontrar el error.\n\nLa actividad incluye tres recorridos con distintos niveles de dificultad. Las soluciones propuestas son: camino 1, quinta flecha hacia la derecha; camino 2, cuarta flecha hacia abajo; camino 3, sexta flecha hacia la izquierda.",
+  "adaptaciones": "- Empezar con recorridos más cortos y aumentar progresivamente su dificultad.\n- Utilizar una ficha o elemento manipulativo para seguir las instrucciones.\n- Acompañar las flechas con indicaciones verbales y gestos.\n- Ampliar el tamaño de las cuadrículas para facilitar su visualización.\n- Resolver los recorridos en parejas o pequeños grupos.\n- Representar los movimientos corporalmente sobre una cuadrícula en el suelo.\n- Ofrecer apoyo individual mediante preguntas orientadoras, sin anticipar la solución.",
+  "archivos": [
+    {
+      "archivo": "/media/documentos/flecha-equivocada.pdf"
+    }
+  ]
+}
