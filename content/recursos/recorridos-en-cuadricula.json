@@ -1,15 +1,13 @@
 {
-  "ejemplo": true,
   "titulo": "Recorridos en cuadrícula: programar antes de la pantalla",
   "fecha": "2026-12-02",
-  "destacado": true,
-  "tipo": "imprimibles",
+  "borrador": false,
+  "ejemplo": false,
+  "resumen": "Un tablero para ordenar instrucciones, probarlas y corregirlas, con o sin robot.",
   "etapa": [
     "infantil",
     "primaria"
   ],
-  "edad": "5-8 años",
-  "area": "Interdisciplinar",
   "categorias": [
     "infantil:logico-matematica",
     "primaria:competencia-digital"
@@ -18,13 +16,34 @@
     "pensamiento-computacional",
     "robotica"
   ],
-  "herramienta": "bee-bot",
   "etiquetas": [
     "programación",
     "robótica",
     "orientación espacial"
   ],
-  "resumen": "Un tablero para ordenar instrucciones, probarlas y corregirlas, con o sin robot.",
+  "lineas": [
+    "edtech"
+  ],
+  "revision": false,
+  "destacado": true,
+  "tipo": "imprimibles",
+  "colecciones": [
+    "robotica",
+    "pensamiento-computacional"
+  ],
+  "edades": [
+    "5-6",
+    "6-8"
+  ],
+  "finalidades": [
+    "introducir",
+    "investigar"
+  ],
+  "utilidad": "Entrena anticipación, secuencia y corrección de errores antes de usar pantallas.",
+  "lamina": "/media/imagenes/lamina-tablero-recorridos.webp",
+  "edad": "5-8 años",
+  "area": "Interdisciplinar",
+  "herramienta": "bee-bot",
   "descripcion": "El alumnado anticipa un trayecto, lo representa con flechas y lo comprueba. Puede hacerse con el cuerpo en el suelo o con un robot como Bee-Bot.",
   "objetivos": [
     "Secuenciar instrucciones para llegar a una meta.",
@@ -49,22 +68,5 @@
       "texto": "Web del robot Bee-Bot (fabricante)",
       "url": "https://www.tts-group.co.uk/bee-bot-programmable-floor-robot/1015268.html"
     }
-  ],
-  "colecciones": [
-    "robotica",
-    "pensamiento-computacional"
-  ],
-  "edades": [
-    "5-6",
-    "6-8"
-  ],
-  "finalidades": [
-    "introducir",
-    "investigar"
-  ],
-  "lineas": [
-    "edtech"
-  ],
-  "utilidad": "Entrena anticipación, secuencia y corrección de errores antes de usar pantallas.",
-  "lamina": "/media/imagenes/lamina-tablero-recorridos.webp"
+  ]
 }
