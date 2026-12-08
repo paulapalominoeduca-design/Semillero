@@ -1,0 +1,75 @@
+{
+  "titulo": "Órdenes para el robot",
+  "fecha": "2026-12-08",
+  "borrador": false,
+  "ejemplo": false,
+  "resumen": "Tarjetas imprimibles para iniciarse en la robótica educativa mediante la secuenciación de instrucciones. El alumnado ordena movimientos, anticipa recorridos y comprueba sus decisiones con un robot de suelo o mediante el propio cuerpo.",
+  "portadaAlt": "Tarjetas imprimibles con flechas de avance, retroceso y giros a izquierda y derecha, junto a instrucciones para probar el recorrido.",
+  "etapa": [
+    "infantil"
+  ],
+  "categorias": [
+    "infantil:proyectos-educativos"
+  ],
+  "temas": [
+    "robotica",
+    "pensamiento-computacional"
+  ],
+  "etiquetas": [
+    "robótica",
+    "pensamiento computacional",
+    "secuenciación",
+    "orientación espacial",
+    "sin pantallas",
+    "algoritmos",
+    "Infantil"
+  ],
+  "lineas": [
+    "edtech"
+  ],
+  "revision": false,
+  "destacado": false,
+  "tipo": "imprimibles",
+  "colecciones": [
+    "robotica",
+    "pensamiento-computacional"
+  ],
+  "edades": [
+    "5-6"
+  ],
+  "finalidades": [
+    "introducir",
+    "practicar"
+  ],
+  "utilidad": "Permite trabajar la secuenciación, la anticipación y la orientación espacial de forma manipulativa. Favorece que el alumnado comprenda que un recorrido puede planificarse, ejecutarse y revisarse, desarrollando estrategias de resolución de problemas y detección de errores.",
+  "lamina": "/media/imagenes/lamina-ordenes-robot.webp",
+  "nivel": "3.º de Educación Infantil",
+  "edad": "5-6 años",
+  "area": "Descubrimiento y exploración del entorno",
+  "duracion": "15-20 minutos (orientativa, adaptable al grupo)",
+  "herramienta": "bee-bot",
+  "descripcion": "Material manipulativo compuesto por tarjetas recortables que representan diferentes instrucciones de movimiento: avanzar, retroceder, girar a la izquierda y girar a la derecha, además de una tarjeta para iniciar la prueba.\n\nEl alumnado organiza las tarjetas para construir una secuencia de instrucciones, anticipa el recorrido y comprueba si el resultado coincide con lo previsto. Puede utilizarse con un robot de suelo o realizarse sin dispositivos, convirtiendo a un niño o niña en el robot y utilizando las baldosas como cuadrícula.",
+  "objetivos": [
+    "Reconocer y comprender instrucciones básicas de movimiento.",
+    "Ordenar secuencias para alcanzar un objetivo.",
+    "Anticipar el resultado de un recorrido antes de ejecutarlo.",
+    "Diferenciar los giros de los desplazamientos.",
+    "Detectar errores y modificar instrucciones.",
+    "Desarrollar el razonamiento lógico y la resolución de problemas."
+  ],
+  "competencias": "- Desarrollar habilidades lógico-matemáticas mediante la exploración de recorridos y relaciones espaciales.\n- Aplicar estrategias de planificación, anticipación y comprobación en la resolución de pequeños retos.\n- Participar en actividades cooperativas, comunicando y compartiendo decisiones.",
+  "saberes": "- Nociones espaciales básicas: delante, detrás, izquierda y derecha.\n- Secuenciación y ordenación de instrucciones.\n- Relaciones entre las acciones y sus consecuencias.\n- Iniciación al pensamiento computacional.\n- Resolución de problemas mediante ensayo, comprobación y corrección.\n- Interacción y cooperación en pequeños grupos.",
+  "materiales": [
+    "Tarjetas de instrucciones impresas y recortadas.",
+    "Robot educativo de suelo.",
+    "Cuadrícula o baldosas del aula, si se realiza sin robot.",
+    "Punto de salida y meta."
+  ],
+  "desarrollo": "1. Presentación del reto: se establece un punto de salida y una meta que el robot debe alcanzar.\n2. Organización: en pequeños grupos, el alumnado coloca las tarjetas en fila para diseñar el recorrido.\n3. Anticipación: se leen las instrucciones en voz alta, señalando cada tarjeta antes de ponerlas en práctica.\n4. Experimentación: se ejecuta la secuencia con el robot o mediante el desplazamiento de un compañero o compañera por las baldosas.\n5. Revisión: si el resultado no es el esperado, se revisan las instrucciones y se modifica el recorrido.\n\nSe recomienda comenzar únicamente con avances, incorporar después los giros y añadir progresivamente pequeños obstáculos.",
+  "adaptaciones": "- Comenzar con secuencias cortas y pocas tarjetas.\n- Utilizar apoyos visuales, demostraciones y modelado corporal.\n- Incorporar progresivamente nuevas instrucciones según el ritmo de aprendizaje.\n- Ofrecer tarjetas de mayor tamaño y facilitar su manipulación.\n- Permitir participar señalando, verbalizando o colocando las instrucciones.\n- Realizar el recorrido corporalmente cuando no se disponga de robot.",
+  "archivos": [
+    {
+      "archivo": "/media/documentos/ordenes-robot-1.pdf"
+    }
+  ]
+}
