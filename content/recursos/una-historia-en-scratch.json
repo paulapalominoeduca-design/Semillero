@@ -1,14 +1,12 @@
 {
-  "ejemplo": true,
   "titulo": "Contamos una historia con Scratch",
   "fecha": "2026-11-20",
-  "tipo": "propuesta",
+  "borrador": false,
+  "ejemplo": false,
+  "resumen": "Guion, personajes y bloques: una narración animada creada en parejas.",
   "etapa": [
     "primaria"
   ],
-  "nivel": "3.er ciclo",
-  "edad": "10-12 años",
-  "area": "Interdisciplinar",
   "categorias": [
     "primaria:competencia-digital",
     "primaria:educacion-artistica"
@@ -17,12 +15,32 @@
     "pensamiento-computacional",
     "competencia-digital"
   ],
-  "herramienta": "scratch",
   "etiquetas": [
     "programación",
     "narración"
   ],
-  "resumen": "Guion, personajes y bloques: una narración animada creada en parejas.",
+  "lineas": [
+    "edtech"
+  ],
+  "revision": false,
+  "destacado": false,
+  "tipo": "propuesta",
+  "colecciones": [
+    "recursos-digitales",
+    "pensamiento-computacional",
+    "cuentos"
+  ],
+  "edades": [
+    "8-12"
+  ],
+  "finalidades": [
+    "investigar"
+  ],
+  "utilidad": "Une planificación narrativa y programación.",
+  "nivel": "3.er ciclo",
+  "edad": "10-12 años",
+  "area": "Interdisciplinar",
+  "herramienta": "scratch",
   "descripcion": "Antes de programar, cada pareja dibuja un guion gráfico. Después traduce cada viñeta a bloques.",
   "objetivos": [
     "Planificar una narración.",
@@ -37,20 +55,5 @@
       "texto": "Abrir Scratch",
       "url": "https://scratch.mit.edu/"
     }
-  ],
-  "colecciones": [
-    "recursos-digitales",
-    "pensamiento-computacional",
-    "cuentos"
-  ],
-  "edades": [
-    "8-12"
-  ],
-  "finalidades": [
-    "investigar"
-  ],
-  "lineas": [
-    "edtech"
-  ],
-  "utilidad": "Une planificación narrativa y programación."
+  ]
 }
