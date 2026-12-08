@@ -1,25 +1,54 @@
 {
   "pendiente": true,
   "nombre": "Paula Palomino García",
-  "cargo": "[Tu titulación o puesto actual]",
-  "foto": "",
-  "presentacion": "Semillero es mi sitio para dar forma a las ideas que se me ocurren para el aula. Lo hago porque me gusta y quiero hacerlo.",
-  "filosofia": "[Cuenta tu forma de entender la educación. Puedes partir de ideas como el juego, la inclusión o la escuela abierta al entorno, y escribirlas con tus palabras.]",
+  "cargo": "Maestra de Educación Infantil",
+  "presentacion": "Semillero es mi sitio para dar forma a las ideas que se me ocurren para el aula. Esta idea surge del amor a mi profesión y de la posibilidad de ofertar recursos para los más peques desde casa. ",
+  "filosofia": "Entiendo la educación como un proceso activo donde el alumnado es el verdadero protagonista de su aprendizaje. Creo en un aula viva, donde equivocarse forma parte natural del descubrimiento y donde la curiosidad es el motor principal para construir conocimientos duraderos.\nMi objetivo al diseñar recursos y proyectos es conectar los contenidos curriculares con la realidad cercana del estudiante, fomentando el pensamiento crítico, la creatividad y el trabajo cooperativo. Busco que cada propuesta invite a hacerse preguntas, experimentar y encontrar sentido a lo que se aprende.",
   "formacion": [
     {
-      "periodo": "[Año]",
-      "titulo": "[Título o curso]",
-      "detalle": "[Centro y breve descripción]"
+      "periodo": "2021-2025",
+      "titulo": "Grado en Educación Infantil — Mención en Lengua Extranjera (Inglés)",
+      "detalle": "Universidad de Salamanca (USAL)"
+    },
+    {
+      "periodo": "2025",
+      "titulo": "Declaración Eclesiástica de Competencia Académica (DECA)",
+      "detalle": "Universidad de Almería (UAL)"
+    },
+    {
+      "periodo": "2022",
+      "titulo": "Certificación Oficial de Inglés — Nivel B2",
+      "detalle": "Cambridge English Level 1 Certificate in ESOL International (First)"
     }
   ],
   "experiencia": [
     {
-      "periodo": "[Años]",
-      "titulo": "[Puesto]",
-      "detalle": "[Centro, etapa y aprendizajes principales]"
+      "periodo": "2025",
+      "titulo": "Maestra en prácticas de Educación Infantil (y apoyo en Inglés)",
+      "detalle": "CEIP Riomanzanas (Zamora) — Educación Infantil. Diseño e implementación de situaciones de aprendizaje, dinamización de rutinas y sesiones en inglés (mención), creación de materiales manipulativos y acompañamiento individualizado en el aula."
+    },
+    {
+      "periodo": "2023-2024",
+      "titulo": "Maestra en prácticas de Educación Infantil",
+      "detalle": "CEIP Galera Moreno (Zamora) — Educación Infantil. Participación activa en las dinámicas diarias del aula, gestión de rincones de juego, trabajo cooperativo con el equipo docente y elaboración de recursos didácticos adaptados a la etapa.\n"
     }
   ],
-  "especialidades": [],
-  "competencias": [],
-  "herramientas": []
+  "especialidades": [
+    "Educación Infantil",
+    "Lengua Inglesa (Mención)",
+    "Religión (DECA)"
+  ],
+  "competencias": [
+    "Diseño de materiales manipulativos",
+    "Aprendizaje basado en el juego",
+    "Atención a la diversidad",
+    "Dinamización en inglés"
+  ],
+  "herramientas": [
+    "Genially",
+    "Canva",
+    "Scratch",
+    "Delightex EDU",
+    "Word, Excel, Power Point..."
+  ]
 }
