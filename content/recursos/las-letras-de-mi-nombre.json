@@ -1,14 +1,12 @@
 {
-  "ejemplo": true,
   "titulo": "Las letras de mi nombre",
   "fecha": "2026-12-03",
-  "tipo": "fichas",
+  "borrador": false,
+  "ejemplo": false,
+  "resumen": "Una ficha abierta para explorar el nombre propio al ritmo de cada niño y niña.",
   "etapa": [
     "infantil"
   ],
-  "nivel": "5 años",
-  "edad": "5-6 años",
-  "area": "Comunicación y representación de la realidad",
   "categorias": [
     "infantil:lectoescritura"
   ],
@@ -16,7 +14,27 @@
     "nombre propio",
     "lectoescritura"
   ],
-  "resumen": "Una ficha abierta para explorar el nombre propio al ritmo de cada niño y niña.",
+  "lineas": [
+    "creative-resources"
+  ],
+  "revision": false,
+  "destacado": false,
+  "tipo": "fichas",
+  "colecciones": [
+    "lectoescritura"
+  ],
+  "edades": [
+    "5-6"
+  ],
+  "finalidades": [
+    "practicar",
+    "evaluar"
+  ],
+  "utilidad": "Permite observar cómo escribe cada niño o niña a partir de una palabra con significado propio.",
+  "lamina": "/media/imagenes/lamina-mi-nombre.webp",
+  "nivel": "5 años",
+  "edad": "5-6 años",
+  "area": "Comunicación y representación de la realidad",
   "descripcion": "El nombre propio es una palabra con enorme sentido para quien aprende. La ficha permite escribir como cada cual sabe antes de comparar con el modelo.",
   "objetivos": [
     "Reconocer el propio nombre.",
@@ -33,19 +51,5 @@
       "archivo": "/media/documentos/mi-nombre.pdf"
     }
   ],
-  "colecciones": [
-    "lectoescritura"
-  ],
-  "edades": [
-    "5-6"
-  ],
-  "finalidades": [
-    "practicar",
-    "evaluar"
-  ],
-  "lineas": [
-    "creative-resources"
-  ],
-  "utilidad": "Permite observar cómo escribe cada niño o niña a partir de una palabra con significado propio.",
-  "lamina": "/media/imagenes/lamina-mi-nombre.webp"
+  "temas": []
 }
